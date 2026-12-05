@@ -1,5 +1,5 @@
 {
-  "generado_en": "2026-12-04T12:59:07+00:00",
+  "generado_en": "2026-12-05T00:44:01+00:00",
   "cp": "33012",
   "resultados": [
     {
@@ -3611,7 +3611,7 @@
       "opciones": [
         {
           "supermercado": "Mercadona",
-          "nombre_real": "Yogur sabor macedonia Hacendado",
+          "nombre_real": "Yogur sabor limón Hacendado",
           "marca": "",
           "precio": 0.75,
           "unidad": "kg",
@@ -3620,7 +3620,7 @@
         },
         {
           "supermercado": "Mercadona",
-          "nombre_real": "Yogur sabor limón Hacendado",
+          "nombre_real": "Yogur sabor macedonia Hacendado",
           "marca": "",
           "precio": 0.75,
           "unidad": "kg",
@@ -5760,20 +5760,20 @@
         },
         {
           "supermercado": "Mercadona",
-          "nombre_real": "Pan de molde sin gluten blanco Hacendado",
-          "marca": "",
-          "precio": 2.74,
-          "unidad": "kg",
-          "precio_unidad": 5.48,
-          "url": ""
-        },
-        {
-          "supermercado": "Mercadona",
           "nombre_real": "Pan de molde cereales sin gluten Hacendado",
           "marca": "",
           "precio": 2.74,
           "unidad": "kg",
           "precio_unidad": 5.83,
+          "url": ""
+        },
+        {
+          "supermercado": "Mercadona",
+          "nombre_real": "Pan de molde sin gluten blanco Hacendado",
+          "marca": "",
+          "precio": 2.74,
+          "unidad": "kg",
+          "precio_unidad": 5.48,
           "url": ""
         },
         {
@@ -6197,7 +6197,7 @@
         },
         {
           "supermercado": "Mercadona",
-          "nombre_real": "Barra pan de pueblo rebanada",
+          "nombre_real": "Barra pan de pueblo",
           "marca": "",
           "precio": 1.6,
           "unidad": "kg",
@@ -6206,7 +6206,7 @@
         },
         {
           "supermercado": "Mercadona",
-          "nombre_real": "Barra pan de pueblo",
+          "nombre_real": "Barra pan de pueblo rebanada",
           "marca": "",
           "precio": 1.6,
           "unidad": "kg",
@@ -6770,7 +6770,7 @@
       "opciones": [
         {
           "supermercado": "Mercadona",
-          "nombre_real": "Arroz cocido integral Sabroz",
+          "nombre_real": "Arroz cocido redondo Sabroz",
           "marca": "",
           "precio": 1.05,
           "unidad": "kg",
@@ -6779,7 +6779,7 @@
         },
         {
           "supermercado": "Mercadona",
-          "nombre_real": "Arroz cocido redondo Sabroz",
+          "nombre_real": "Arroz cocido integral Sabroz",
           "marca": "",
           "precio": 1.05,
           "unidad": "kg",
@@ -10375,20 +10375,20 @@
         },
         {
           "supermercado": "Mercadona",
-          "nombre_real": "Garbanzo cocido Hacendado",
-          "marca": "",
-          "precio": 0.75,
-          "unidad": "kg",
-          "precio_unidad": 2.54,
-          "url": ""
-        },
-        {
-          "supermercado": "Mercadona",
           "nombre_real": "Alubia cocida blanca Hacendado",
           "marca": "",
           "precio": 0.75,
           "unidad": "kg",
           "precio_unidad": 1.32,
+          "url": ""
+        },
+        {
+          "supermercado": "Mercadona",
+          "nombre_real": "Garbanzo cocido Hacendado",
+          "marca": "",
+          "precio": 0.75,
+          "unidad": "kg",
+          "precio_unidad": 2.54,
           "url": ""
         },
         {
@@ -10438,7 +10438,7 @@
         },
         {
           "supermercado": "Mercadona",
-          "nombre_real": "Lenteja cocida Hacendado",
+          "nombre_real": "Garbanzo cocido Pedrosillano Hacendado",
           "marca": "",
           "precio": 0.9,
           "unidad": "kg",
@@ -10447,7 +10447,7 @@
         },
         {
           "supermercado": "Mercadona",
-          "nombre_real": "Garbanzo cocido Pedrosillano Hacendado",
+          "nombre_real": "Lenteja cocida Hacendado",
           "marca": "",
           "precio": 0.9,
           "unidad": "kg",
@@ -11101,21 +11101,21 @@
         },
         {
           "supermercado": "Alimerka",
-          "nombre_real": "BEBIDA ENERGÉTICA MANGO LOCO 50 CL.",
-          "marca": "MONSTER",
-          "precio": 1.89,
-          "unidad": "L",
-          "precio_unidad": 3.78,
-          "url": "https://www.alimerkaonline.es/10015187.html"
-        },
-        {
-          "supermercado": "Alimerka",
           "nombre_real": "PATÉ DE ATÚN EN ESCABECHE 75 G.",
           "marca": "LA PIARA",
           "precio": 1.89,
           "unidad": "kg",
           "precio_unidad": 25.2,
           "url": "https://www.alimerkaonline.es/742067.html"
+        },
+        {
+          "supermercado": "Alimerka",
+          "nombre_real": "BEBIDA ENERGÉTICA MANGO LOCO 50 CL.",
+          "marca": "MONSTER",
+          "precio": 1.89,
+          "unidad": "L",
+          "precio_unidad": 3.78,
+          "url": "https://www.alimerkaonline.es/10015187.html"
         },
         {
           "supermercado": "Más y Más",
@@ -11143,6 +11143,15 @@
           "unidad": "kg",
           "precio_unidad": 12.76,
           "url": "https://www.alimerkaonline.es/10019770.html"
+        },
+        {
+          "supermercado": "Alimerka",
+          "nombre_real": "TÉ VERDE MARACUYÁ 1,5 LITROS",
+          "marca": "FUZE TEA",
+          "precio": 2.09,
+          "unidad": "L",
+          "precio_unidad": 1.39,
+          "url": "https://www.alimerkaonline.es/10028510.html"
         },
         {
           "supermercado": "Alimerka",
@@ -11467,15 +11476,6 @@
           "unidad": "kg",
           "precio_unidad": 7.36,
           "url": "https://www.alimerkaonline.es/10032381.html"
-        },
-        {
-          "supermercado": "Alimerka",
-          "nombre_real": "BONITO DEL NORTE EN ACEITE DE OLIVA 260 G.",
-          "marca": "EL PROGRESO",
-          "precio": 6.99,
-          "unidad": "kg",
-          "precio_unidad": 26.88,
-          "url": "https://www.alimerkaonline.es/10010210.html"
         },
         {
           "supermercado": "Hipercor",
@@ -13877,7 +13877,7 @@
         },
         {
           "supermercado": "Mercadona",
-          "nombre_real": "Chorizo Pamplona extra Hacendado lonchas",
+          "nombre_real": "Chorizo extra Hacendado lonchas",
           "marca": "",
           "precio": 1.75,
           "unidad": "kg",
@@ -13886,7 +13886,7 @@
         },
         {
           "supermercado": "Mercadona",
-          "nombre_real": "Chorizo extra Hacendado lonchas",
+          "nombre_real": "Chorizo Pamplona extra Hacendado lonchas",
           "marca": "",
           "precio": 1.75,
           "unidad": "kg",
@@ -15385,20 +15385,20 @@
         },
         {
           "supermercado": "Mercadona",
-          "nombre_real": "Figuritas de merluza empanadas Hacendado ultracongeladas",
-          "marca": "",
-          "precio": 3.75,
-          "unidad": "kg",
-          "precio_unidad": 7.5,
-          "url": ""
-        },
-        {
-          "supermercado": "Mercadona",
           "nombre_real": "Fingers de merluza Hacendado ultracongelados",
           "marca": "",
           "precio": 3.75,
           "unidad": "kg",
           "precio_unidad": 9.38,
+          "url": ""
+        },
+        {
+          "supermercado": "Mercadona",
+          "nombre_real": "Figuritas de merluza empanadas Hacendado ultracongeladas",
+          "marca": "",
+          "precio": 3.75,
+          "unidad": "kg",
+          "precio_unidad": 7.5,
           "url": ""
         },
         {
@@ -22706,20 +22706,20 @@
         },
         {
           "supermercado": "Mercadona",
-          "nombre_real": "Galletas María dorada Hacendado 0% azúcares añadidos",
-          "marca": "",
-          "precio": 1.5,
-          "unidad": "kg",
-          "precio_unidad": 3.75,
-          "url": ""
-        },
-        {
-          "supermercado": "Mercadona",
           "nombre_real": "Pan tostado 100% espelta integral Hacendado",
           "marca": "",
           "precio": 1.5,
           "unidad": "kg",
           "precio_unidad": 6.0,
+          "url": ""
+        },
+        {
+          "supermercado": "Mercadona",
+          "nombre_real": "Galletas María dorada Hacendado 0% azúcares añadidos",
+          "marca": "",
+          "precio": 1.5,
+          "unidad": "kg",
+          "precio_unidad": 3.75,
           "url": ""
         },
         {
@@ -23003,20 +23003,20 @@
         },
         {
           "supermercado": "Mercadona",
-          "nombre_real": "Galletas Divertidas con cereales Hacendado",
-          "marca": "",
-          "precio": 1.9,
-          "unidad": "kg",
-          "precio_unidad": 4.62,
-          "url": ""
-        },
-        {
-          "supermercado": "Mercadona",
           "nombre_real": "Tortitas de maíz con chocolate Hacendado",
           "marca": "",
           "precio": 1.9,
           "unidad": "kg",
           "precio_unidad": 14.62,
+          "url": ""
+        },
+        {
+          "supermercado": "Mercadona",
+          "nombre_real": "Galletas Divertidas con cereales Hacendado",
+          "marca": "",
+          "precio": 1.9,
+          "unidad": "kg",
+          "precio_unidad": 4.62,
           "url": ""
         },
         {
@@ -23219,7 +23219,7 @@
         },
         {
           "supermercado": "Mercadona",
-          "nombre_real": "Muesli Crunchy Hacendado con fruta",
+          "nombre_real": "Muesli Hacendado 50% frutas y frutos secos",
           "marca": "",
           "precio": 2.1,
           "unidad": "kg",
@@ -23228,7 +23228,7 @@
         },
         {
           "supermercado": "Mercadona",
-          "nombre_real": "Muesli Hacendado 50% frutas y frutos secos",
+          "nombre_real": "Muesli Crunchy Hacendado con fruta",
           "marca": "",
           "precio": 2.1,
           "unidad": "kg",
@@ -24286,20 +24286,20 @@
         },
         {
           "supermercado": "Mercadona",
-          "nombre_real": "Galletas Digestive 0% azúcares añadidos Hacendado",
-          "marca": "",
-          "precio": 1.4,
-          "unidad": "kg",
-          "precio_unidad": 3.5,
-          "url": ""
-        },
-        {
-          "supermercado": "Mercadona",
           "nombre_real": "Galletas rellenas de chocolate Hacendado 0% azúcares añadidos",
           "marca": "",
           "precio": 1.4,
           "unidad": "kg",
           "precio_unidad": 5.6,
+          "url": ""
+        },
+        {
+          "supermercado": "Mercadona",
+          "nombre_real": "Galletas Digestive 0% azúcares añadidos Hacendado",
+          "marca": "",
+          "precio": 1.4,
+          "unidad": "kg",
+          "precio_unidad": 3.5,
           "url": ""
         },
         {
@@ -24421,20 +24421,20 @@
         },
         {
           "supermercado": "Mercadona",
-          "nombre_real": "Galletas Digestive Hacendado",
-          "marca": "",
-          "precio": 1.55,
-          "unidad": "kg",
-          "precio_unidad": 1.94,
-          "url": ""
-        },
-        {
-          "supermercado": "Mercadona",
           "nombre_real": "Galletas de cacao Caocream Hacendado rellenas de crema",
           "marca": "",
           "precio": 1.55,
           "unidad": "kg",
           "precio_unidad": 3.52,
+          "url": ""
+        },
+        {
+          "supermercado": "Mercadona",
+          "nombre_real": "Galletas Digestive Hacendado",
+          "marca": "",
+          "precio": 1.55,
+          "unidad": "kg",
+          "precio_unidad": 1.94,
           "url": ""
         },
         {
@@ -26600,20 +26600,20 @@
         },
         {
           "supermercado": "Mercadona",
-          "nombre_real": "Café en cápsula cortado Dolce Gusto",
-          "marca": "",
-          "precio": 4.95,
-          "unidad": "kg",
-          "precio_unidad": 49.11,
-          "url": ""
-        },
-        {
-          "supermercado": "Mercadona",
           "nombre_real": "Café en cápsula ristretto napoli Dolce Gusto",
           "marca": "",
           "precio": 4.95,
           "unidad": "kg",
           "precio_unidad": 38.67,
+          "url": ""
+        },
+        {
+          "supermercado": "Mercadona",
+          "nombre_real": "Café en cápsula cortado Dolce Gusto",
+          "marca": "",
+          "precio": 4.95,
+          "unidad": "kg",
+          "precio_unidad": 49.11,
           "url": ""
         },
         {
@@ -26983,11 +26983,11 @@
         },
         {
           "supermercado": "Mercadona",
-          "nombre_real": "Infusión Hinojo Hacendado",
+          "nombre_real": "Infusión quema grasas Hacendado",
           "marca": "",
           "precio": 1.05,
           "unidad": "kg",
-          "precio_unidad": 26.25,
+          "precio_unidad": 35.0,
           "url": ""
         },
         {
@@ -27001,11 +27001,11 @@
         },
         {
           "supermercado": "Mercadona",
-          "nombre_real": "Infusión quema grasas Hacendado",
+          "nombre_real": "Infusión Hinojo Hacendado",
           "marca": "",
           "precio": 1.05,
           "unidad": "kg",
-          "precio_unidad": 35.0,
+          "precio_unidad": 26.25,
           "url": ""
         },
         {
@@ -27851,15 +27851,6 @@
           "url": "https://www.alimerkaonline.es/764003.html"
         },
         {
-          "supermercado": "Hipercor",
-          "nombre_real": "agua mineral natural de mineralización muy débil botella 1,5 l - Bezoya",
-          "marca": "bezoya",
-          "precio": 0.73,
-          "unidad": "L",
-          "precio_unidad": 0.49,
-          "url": "https://www.hipercor.es/supermercado/B001018630000539-bezoya-agua-mineral-natural-de-mineralizacion-muy-debil-botella-15-l/"
-        },
-        {
           "supermercado": "Alimerka",
           "nombre_real": "AGUA MINERAL NATURAL 50 CL.",
           "marca": "AURARA",
@@ -27878,15 +27869,6 @@
           "url": "https://www.hipercor.es/supermercado/B001018630000737-lanjaron-agua-mineral-natural-botella-15-l/"
         },
         {
-          "supermercado": "Hipercor",
-          "nombre_real": "agua mineral natural botella 50 cl - Solan De Cabras",
-          "marca": "solan de cabras",
-          "precio": 0.75,
-          "unidad": "L",
-          "precio_unidad": 1.5,
-          "url": "https://www.hipercor.es/supermercado/B001018630600189-solan-de-cabras-agua-mineral-natural-botella-50-cl/"
-        },
-        {
           "supermercado": "Más y Más",
           "nombre_real": "Agua mineral BEZOYA 1,5L",
           "marca": "BEZOYA",
@@ -27894,6 +27876,15 @@
           "unidad": "L",
           "precio_unidad": 0.5,
           "url": "https://www.supermasymasonline.com/agua-mineral-bezoya-1-5l/0054102.html"
+        },
+        {
+          "supermercado": "Hipercor",
+          "nombre_real": "agua mineral natural de mineralización muy débil botella 1,5 l - Bezoya",
+          "marca": "bezoya",
+          "precio": 0.77,
+          "unidad": "L",
+          "precio_unidad": 0.51,
+          "url": "https://www.hipercor.es/supermercado/B001018630000539-bezoya-agua-mineral-natural-de-mineralizacion-muy-debil-botella-15-l/"
         },
         {
           "supermercado": "Alimerka",
@@ -27948,6 +27939,15 @@
           "unidad": "L",
           "precio_unidad": 0.43,
           "url": "https://www.hipercor.es/supermercado/B001018630000299-fuente-liviana-agua-mineral-natural-de-mineralizacion-debil-botella-2-l/"
+        },
+        {
+          "supermercado": "Hipercor",
+          "nombre_real": "agua mineral natural botella 50 cl - Solan De Cabras",
+          "marca": "solan de cabras",
+          "precio": 0.85,
+          "unidad": "L",
+          "precio_unidad": 1.7,
+          "url": "https://www.hipercor.es/supermercado/B001018630600189-solan-de-cabras-agua-mineral-natural-botella-50-cl/"
         },
         {
           "supermercado": "Mercadona",
@@ -33580,7 +33580,7 @@
         },
         {
           "supermercado": "Mercadona",
-          "nombre_real": "Activador quitamanchas ropa blanca Oxi Active Bosque Verde en polvo",
+          "nombre_real": "Activador quitamanchas ropa de color Oxi Active Bosque Verde en polvo",
           "marca": "",
           "precio": 3.25,
           "unidad": "kg",
@@ -33589,7 +33589,7 @@
         },
         {
           "supermercado": "Mercadona",
-          "nombre_real": "Activador quitamanchas ropa de color Oxi Active Bosque Verde en polvo",
+          "nombre_real": "Activador quitamanchas ropa blanca Oxi Active Bosque Verde en polvo",
           "marca": "",
           "precio": 3.25,
           "unidad": "kg",
@@ -33882,7 +33882,7 @@
         },
         {
           "supermercado": "Mercadona",
-          "nombre_real": "Suavizante ropa Violets Bosque Verde concentrado",
+          "nombre_real": "Suavizante ropa Floral Bosque Verde concentrado",
           "marca": "",
           "precio": 1.8,
           "unidad": "L",
@@ -33891,7 +33891,7 @@
         },
         {
           "supermercado": "Mercadona",
-          "nombre_real": "Suavizante ropa Floral Bosque Verde concentrado",
+          "nombre_real": "Suavizante ropa Violets Bosque Verde concentrado",
           "marca": "",
           "precio": 1.8,
           "unidad": "L",
@@ -36112,7 +36112,7 @@
         },
         {
           "supermercado": "Mercadona",
-          "nombre_real": "Gel de baño coco y lichi Deliplus piel normal",
+          "nombre_real": "Gel de baño oliva Deliplus piel seca",
           "marca": "",
           "precio": 1.6,
           "unidad": "L",
@@ -36130,7 +36130,7 @@
         },
         {
           "supermercado": "Mercadona",
-          "nombre_real": "Gel de baño oliva Deliplus piel seca",
+          "nombre_real": "Gel de baño coco y lichi Deliplus piel normal",
           "marca": "",
           "precio": 1.6,
           "unidad": "L",
@@ -36157,7 +36157,7 @@
         },
         {
           "supermercado": "Mercadona",
-          "nombre_real": "Gel de baño marino y cedro Deliplus piel normal",
+          "nombre_real": "Gel de baño ambar y vetiver Deliplus piel normal",
           "marca": "",
           "precio": 1.6,
           "unidad": "L",
@@ -36166,7 +36166,7 @@
         },
         {
           "supermercado": "Mercadona",
-          "nombre_real": "Gel de baño ambar y vetiver Deliplus piel normal",
+          "nombre_real": "Gel de baño marino y cedro Deliplus piel normal",
           "marca": "",
           "precio": 1.6,
           "unidad": "L",
@@ -36765,7 +36765,7 @@
         },
         {
           "supermercado": "Mercadona",
-          "nombre_real": "Champú Plex Repair Deliplus cabello muy dañado",
+          "nombre_real": "Champú Curl Perfect Deliplus cabello rizado",
           "marca": "",
           "precio": 1.9,
           "unidad": "L",
@@ -36774,7 +36774,7 @@
         },
         {
           "supermercado": "Mercadona",
-          "nombre_real": "Champú Curl Perfect Deliplus cabello rizado",
+          "nombre_real": "Champú Plex Repair Deliplus cabello muy dañado",
           "marca": "",
           "precio": 1.9,
           "unidad": "L",
@@ -40573,7 +40573,7 @@
         },
         {
           "supermercado": "Mercadona",
-          "nombre_real": "Desodorante roll-on Active control Sanex men antitranspirante",
+          "nombre_real": "Desodorante roll-on Zero Sanex",
           "marca": "",
           "precio": 2.3,
           "unidad": "L",
@@ -40582,7 +40582,7 @@
         },
         {
           "supermercado": "Mercadona",
-          "nombre_real": "Desodorante roll-on Zero Sanex",
+          "nombre_real": "Desodorante roll-on Active control Sanex men antitranspirante",
           "marca": "",
           "precio": 2.3,
           "unidad": "L",
@@ -40708,7 +40708,7 @@
         },
         {
           "supermercado": "Mercadona",
-          "nombre_real": "Desodorante roll-on Invisible Black & White Nivea Men antitranspirante",
+          "nombre_real": "Desodorante roll-on Invisible Black & White Nivea antitranspirante",
           "marca": "",
           "precio": 2.5,
           "unidad": "L",
@@ -40717,7 +40717,7 @@
         },
         {
           "supermercado": "Mercadona",
-          "nombre_real": "Desodorante roll-on Invisible Black & White Nivea antitranspirante",
+          "nombre_real": "Desodorante roll-on Invisible Black & White Nivea Men antitranspirante",
           "marca": "",
           "precio": 2.5,
           "unidad": "L",
