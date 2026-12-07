@@ -1,5 +1,5 @@
 {
-  "generado_en": "2026-12-06T15:20:21+00:00",
+  "generado_en": "2026-12-07T00:02:04+00:00",
   "cp": "33012",
   "resultados": [
     {
@@ -12889,6 +12889,15 @@
       "producto": "carne picada",
       "opciones": [
         {
+          "supermercado": "Más y Más",
+          "nombre_real": "Carne picada Mixta kg",
+          "marca": "",
+          "precio": 1.15,
+          "unidad": "",
+          "precio_unidad": null,
+          "url": "https://www.supermasymasonline.com/carne-picada-mixta-kg/0039513.html"
+        },
+        {
           "supermercado": "Mercadona",
           "nombre_real": "Preparado de carne picada cerdo",
           "marca": "",
@@ -12995,15 +13004,6 @@
           "unidad": "kg",
           "precio_unidad": 13.0,
           "url": "https://www.hipercor.es/supermercado/B001018912900653-mercaimpex-carne-picada-de-vacuno-sin-lactosa-y-sin-huevo-bolsa-1-kg/"
-        },
-        {
-          "supermercado": "Más y Más",
-          "nombre_real": "Carne picada Mixta kg",
-          "marca": "",
-          "precio": 13.5,
-          "unidad": "kg",
-          "precio_unidad": 13.5,
-          "url": "https://www.supermasymasonline.com/carne-picada-mixta-kg/0039513.html"
         }
       ]
     },
