@@ -1,5 +1,5 @@
 {
-  "generado_en": "2026-12-13T04:01:32+00:00",
+  "generado_en": "2026-12-13T21:02:01+00:00",
   "cp": "33012",
   "resultados": [
     {
@@ -7012,15 +7012,6 @@
           "url": "https://www.supermasymasonline.com/arroz-alteza-vaporizado-1kg/0013816.html"
         },
         {
-          "supermercado": "Alimerka",
-          "nombre_real": "ARROZ 1 KILO",
-          "marca": "BRILLANTE",
-          "precio": 1.59,
-          "unidad": "kg",
-          "precio_unidad": 1.59,
-          "url": "https://www.alimerkaonline.es/754010.html"
-        },
-        {
           "supermercado": "Hipercor",
           "nombre_real": "arroz vaporizado paquete 1 kg - El Corte Ingles",
           "marca": "el corte ingles",
@@ -7085,15 +7076,6 @@
         },
         {
           "supermercado": "Alimerka",
-          "nombre_real": "ARROZ REDONDO 1 KILO",
-          "marca": "SOS",
-          "precio": 1.75,
-          "unidad": "kg",
-          "precio_unidad": 1.75,
-          "url": "https://www.alimerkaonline.es/754015.html"
-        },
-        {
-          "supermercado": "Alimerka",
           "nombre_real": "ARROZ CON LECHE 200 G.",
           "marca": "LOS CASERINOS",
           "precio": 1.75,
@@ -7127,6 +7109,15 @@
           "unidad": "kg",
           "precio_unidad": 1.85,
           "url": "https://www.alimerkaonline.es/750011.html"
+        },
+        {
+          "supermercado": "Alimerka",
+          "nombre_real": "ARROZ REDONDO 1 KILO",
+          "marca": "SOS",
+          "precio": 1.87,
+          "unidad": "kg",
+          "precio_unidad": 1.87,
+          "url": "https://www.alimerkaonline.es/754015.html"
         },
         {
           "supermercado": "Más y Más",
@@ -7208,6 +7199,15 @@
           "unidad": "kg",
           "precio_unidad": 1.98,
           "url": ""
+        },
+        {
+          "supermercado": "Alimerka",
+          "nombre_real": "ARROZ 1 KILO",
+          "marca": "BRILLANTE",
+          "precio": 1.98,
+          "unidad": "kg",
+          "precio_unidad": 1.98,
+          "url": "https://www.alimerkaonline.es/754010.html"
         },
         {
           "supermercado": "Más y Más",
@@ -10402,7 +10402,7 @@
         },
         {
           "supermercado": "Mercadona",
-          "nombre_real": "Lenteja cocida Hacendado",
+          "nombre_real": "Garbanzo cocido Pedrosillano Hacendado",
           "marca": "",
           "precio": 0.9,
           "unidad": "kg",
@@ -10411,7 +10411,7 @@
         },
         {
           "supermercado": "Mercadona",
-          "nombre_real": "Garbanzo cocido Pedrosillano Hacendado",
+          "nombre_real": "Lenteja cocida Hacendado",
           "marca": "",
           "precio": 0.9,
           "unidad": "kg",
@@ -15826,21 +15826,21 @@
         },
         {
           "supermercado": "Más y Más",
-          "nombre_real": "Palitos de mar ARTIQ 400g",
-          "marca": "ARTIQ",
-          "precio": 4.95,
-          "unidad": "kg",
-          "precio_unidad": 12.38,
-          "url": "https://www.supermasymasonline.com/palitos-de-mar-artiq-400g/0044902.html"
-        },
-        {
-          "supermercado": "Más y Más",
           "nombre_real": "Banderillas belmonte 250g",
           "marca": "GOURMET BELMONTE",
           "precio": 4.95,
           "unidad": "kg",
           "precio_unidad": 19.8,
           "url": "https://www.supermasymasonline.com/banderillas-belmonte-250g/0040455.html"
+        },
+        {
+          "supermercado": "Más y Más",
+          "nombre_real": "Palitos de mar ARTIQ 400g",
+          "marca": "ARTIQ",
+          "precio": 4.95,
+          "unidad": "kg",
+          "precio_unidad": 12.38,
+          "url": "https://www.supermasymasonline.com/palitos-de-mar-artiq-400g/0044902.html"
         },
         {
           "supermercado": "Hipercor",
@@ -15907,20 +15907,20 @@
         },
         {
           "supermercado": "Mercadona",
-          "nombre_real": "Filetes de merluza al huevo Hacendado ultracongelados",
-          "marca": "",
-          "precio": 5.15,
-          "unidad": "kg",
-          "precio_unidad": 8.58,
-          "url": ""
-        },
-        {
-          "supermercado": "Mercadona",
           "nombre_real": "Porciones de merluza del Cabo sin piel Hacendado ultracongeladas",
           "marca": "",
           "precio": 5.15,
           "unidad": "kg",
           "precio_unidad": 10.3,
+          "url": ""
+        },
+        {
+          "supermercado": "Mercadona",
+          "nombre_real": "Filetes de merluza al huevo Hacendado ultracongelados",
+          "marca": "",
+          "precio": 5.15,
+          "unidad": "kg",
+          "precio_unidad": 8.58,
           "url": ""
         },
         {
@@ -25497,21 +25497,21 @@
         },
         {
           "supermercado": "Más y Más",
-          "nombre_real": "Café molido Natural ALTEZA 250g",
-          "marca": "ALTEZA",
-          "precio": 2.5,
-          "unidad": "kg",
-          "precio_unidad": 10.0,
-          "url": "https://www.supermasymasonline.com/cafe-molido-natural-alteza-250g/0007224.html"
-        },
-        {
-          "supermercado": "Más y Más",
           "nombre_real": "Café molido mezcla ALTEZA 250g",
           "marca": "ALTEZA",
           "precio": 2.5,
           "unidad": "kg",
           "precio_unidad": 10.0,
           "url": "https://www.supermasymasonline.com/cafe-molido-mezcla-alteza-250g/0007223.html"
+        },
+        {
+          "supermercado": "Más y Más",
+          "nombre_real": "Café molido Natural ALTEZA 250g",
+          "marca": "ALTEZA",
+          "precio": 2.5,
+          "unidad": "kg",
+          "precio_unidad": 10.0,
+          "url": "https://www.supermasymasonline.com/cafe-molido-natural-alteza-250g/0007224.html"
         },
         {
           "supermercado": "Más y Más",
@@ -26911,21 +26911,21 @@
         },
         {
           "supermercado": "Más y Más",
-          "nombre_real": "Infusión de hinojo ALTEZA 20uds",
-          "marca": "ALTEZA",
-          "precio": 1.05,
-          "unidad": "ud",
-          "precio_unidad": 0.05,
-          "url": "https://www.supermasymasonline.com/infusion-de-hinojo-alteza-20uds/0007927.html"
-        },
-        {
-          "supermercado": "Más y Más",
           "nombre_real": "Infusión Quemagrasa ALTEZA 20uds",
           "marca": "ALTEZA",
           "precio": 1.05,
           "unidad": "ud",
           "precio_unidad": 0.05,
           "url": "https://www.supermasymasonline.com/infusion-quemagrasa-alteza-20uds/0007945.html"
+        },
+        {
+          "supermercado": "Más y Más",
+          "nombre_real": "Infusión de hinojo ALTEZA 20uds",
+          "marca": "ALTEZA",
+          "precio": 1.05,
+          "unidad": "ud",
+          "precio_unidad": 0.05,
+          "url": "https://www.supermasymasonline.com/infusion-de-hinojo-alteza-20uds/0007927.html"
         },
         {
           "supermercado": "Más y Más",
@@ -27262,21 +27262,21 @@
         },
         {
           "supermercado": "Más y Más",
-          "nombre_real": "Infusión valeriana POMPADOUR 20 sobres",
-          "marca": "POMPADOUR",
-          "precio": 2.99,
-          "unidad": "",
-          "precio_unidad": null,
-          "url": "https://www.supermasymasonline.com/infusion-valeriana-pompadour-20-sobres/0007982.html"
-        },
-        {
-          "supermercado": "Más y Más",
           "nombre_real": "Infusión Digestive POMPADOUR 20 sobres",
           "marca": "POMPADOUR",
           "precio": 2.99,
           "unidad": "",
           "precio_unidad": null,
           "url": "https://www.supermasymasonline.com/infusion-digestive-pompadour-20-sobres/0007920.html"
+        },
+        {
+          "supermercado": "Más y Más",
+          "nombre_real": "Infusión valeriana POMPADOUR 20 sobres",
+          "marca": "POMPADOUR",
+          "precio": 2.99,
+          "unidad": "",
+          "precio_unidad": null,
+          "url": "https://www.supermasymasonline.com/infusion-valeriana-pompadour-20-sobres/0007982.html"
         },
         {
           "supermercado": "Más y Más",
@@ -27298,21 +27298,21 @@
         },
         {
           "supermercado": "Más y Más",
-          "nombre_real": "Infusión hinojo POMPADOUR 20 sobres",
-          "marca": "POMPADOUR",
-          "precio": 2.99,
-          "unidad": "",
-          "precio_unidad": null,
-          "url": "https://www.supermasymasonline.com/infusion-hinojo-pompadour-20-sobres/0007932.html"
-        },
-        {
-          "supermercado": "Más y Más",
           "nombre_real": "Infusión delgaxan POMPADOUR 20 sobres",
           "marca": "POMPADOUR",
           "precio": 2.99,
           "unidad": "",
           "precio_unidad": null,
           "url": "https://www.supermasymasonline.com/infusion-delgaxan-pompadour-20-sobres/0007918.html"
+        },
+        {
+          "supermercado": "Más y Más",
+          "nombre_real": "Infusión hinojo POMPADOUR 20 sobres",
+          "marca": "POMPADOUR",
+          "precio": 2.99,
+          "unidad": "",
+          "precio_unidad": null,
+          "url": "https://www.supermasymasonline.com/infusion-hinojo-pompadour-20-sobres/0007932.html"
         },
         {
           "supermercado": "Más y Más",
@@ -27343,21 +27343,21 @@
         },
         {
           "supermercado": "Más y Más",
-          "nombre_real": "Infusión frambuesa rooibos HORNIMANS 20 sobres",
-          "marca": "HORNIMANS",
-          "precio": 2.99,
-          "unidad": "",
-          "precio_unidad": null,
-          "url": "https://www.supermasymasonline.com/infusion-frambuesa-rooibos-hornimans-20-sobres/0007902.html"
-        },
-        {
-          "supermercado": "Más y Más",
           "nombre_real": "Infusión duerme bien POMPADOUR 20 sobres",
           "marca": "POMPADOUR",
           "precio": 2.99,
           "unidad": "",
           "precio_unidad": null,
           "url": "https://www.supermasymasonline.com/infusion-duerme-bien-pompadour-20-sobres/0007919.html"
+        },
+        {
+          "supermercado": "Más y Más",
+          "nombre_real": "Infusión frambuesa rooibos HORNIMANS 20 sobres",
+          "marca": "HORNIMANS",
+          "precio": 2.99,
+          "unidad": "",
+          "precio_unidad": null,
+          "url": "https://www.supermasymasonline.com/infusion-frambuesa-rooibos-hornimans-20-sobres/0007902.html"
         },
         {
           "supermercado": "Alimerka",
@@ -29613,21 +29613,21 @@
         },
         {
           "supermercado": "Más y Más",
-          "nombre_real": "Cerveza tostada AMSTEL ORO 33cl",
-          "marca": "AMSTEL ORO",
-          "precio": 0.89,
-          "unidad": "L",
-          "precio_unidad": 2.7,
-          "url": "https://www.supermasymasonline.com/cerveza-tostada-amstel-oro-33cl/0057029.html"
-        },
-        {
-          "supermercado": "Más y Más",
           "nombre_real": "Cerveza ESTRELLA DAMM lata 33cl",
           "marca": "ESTRELLA DAMM",
           "precio": 0.89,
           "unidad": "L",
           "precio_unidad": 2.7,
           "url": "https://www.supermasymasonline.com/cerveza-estrella-damm-lata-33cl/0057024.html"
+        },
+        {
+          "supermercado": "Más y Más",
+          "nombre_real": "Cerveza tostada AMSTEL ORO 33cl",
+          "marca": "AMSTEL ORO",
+          "precio": 0.89,
+          "unidad": "L",
+          "precio_unidad": 2.7,
+          "url": "https://www.supermasymasonline.com/cerveza-tostada-amstel-oro-33cl/0057029.html"
         },
         {
           "supermercado": "Mercadona",
@@ -31534,15 +31534,6 @@
           "url": "https://www.hipercor.es/supermercado/B001018703100034-el-coto-vino-tinto-crianza-doca-rioja-botella-75-cl/"
         },
         {
-          "supermercado": "Mercadona",
-          "nombre_real": "Vino tinto crianza El Coto DO Rioja",
-          "marca": "",
-          "precio": 5.95,
-          "unidad": "L",
-          "precio_unidad": 7.93,
-          "url": ""
-        },
-        {
           "supermercado": "Más y Más",
           "nombre_real": "Vino tinto Crianza DOCa Rioja COTO 750ml",
           "marca": "COTO",
@@ -31585,6 +31576,15 @@
           "precio": 6.35,
           "unidad": "L",
           "precio_unidad": 1.27,
+          "url": ""
+        },
+        {
+          "supermercado": "Mercadona",
+          "nombre_real": "Vino tinto crianza El Coto DO Rioja",
+          "marca": "",
+          "precio": 6.55,
+          "unidad": "L",
+          "precio_unidad": 8.73,
           "url": ""
         },
         {
@@ -31669,15 +31669,6 @@
           "url": "https://www.supermasymasonline.com/vino-tinto-crianza-doca-rioja-marques-de-caceres-750ml/0061221.html"
         },
         {
-          "supermercado": "Mercadona",
-          "nombre_real": "Vino tinto reserva Coto de Imaz DO Rioja",
-          "marca": "",
-          "precio": 7.95,
-          "unidad": "L",
-          "precio_unidad": 10.6,
-          "url": ""
-        },
-        {
           "supermercado": "Más y Más",
           "nombre_real": "Vino tinto Crianza DOCa Rioja GLORIOSO 75cl",
           "marca": "GLORIOSO",
@@ -31757,6 +31748,15 @@
           "unidad": "L",
           "precio_unidad": 11.72,
           "url": "https://www.supermasymasonline.com/vino-tinto-crianza-doca-rioja-lan-750ml/0061239.html"
+        },
+        {
+          "supermercado": "Mercadona",
+          "nombre_real": "Vino tinto reserva Coto de Imaz DO Rioja",
+          "marca": "",
+          "precio": 8.8,
+          "unidad": "L",
+          "precio_unidad": 11.73,
+          "url": ""
         },
         {
           "supermercado": "Más y Más",
@@ -34490,21 +34490,21 @@
         },
         {
           "supermercado": "Más y Más",
-          "nombre_real": "Lavavajillas mano concentrado limon SELEX 1litro",
-          "marca": "SELEX",
-          "precio": 1.8,
-          "unidad": "L",
-          "precio_unidad": 1.8,
-          "url": "https://www.supermasymasonline.com/lavavajillas-mano-concentrado-limon-selex-1litro/0069308.html"
-        },
-        {
-          "supermercado": "Más y Más",
           "nombre_real": "Lavavajillas Aloe Vera concentrado SELEX 1L",
           "marca": "SELEX",
           "precio": 1.8,
           "unidad": "L",
           "precio_unidad": 1.8,
           "url": "https://www.supermasymasonline.com/lavavajillas-aloe-vera-concentrado-selex-1l/0069351.html"
+        },
+        {
+          "supermercado": "Más y Más",
+          "nombre_real": "Lavavajillas mano concentrado limon SELEX 1litro",
+          "marca": "SELEX",
+          "precio": 1.8,
+          "unidad": "L",
+          "precio_unidad": 1.8,
+          "url": "https://www.supermasymasonline.com/lavavajillas-mano-concentrado-limon-selex-1litro/0069308.html"
         },
         {
           "supermercado": "Alimerka",
@@ -36639,7 +36639,7 @@
         },
         {
           "supermercado": "Mercadona",
-          "nombre_real": "Champú Curl Perfect Deliplus cabello rizado",
+          "nombre_real": "Champú Plex Repair Deliplus cabello muy dañado",
           "marca": "",
           "precio": 1.9,
           "unidad": "L",
@@ -36648,7 +36648,7 @@
         },
         {
           "supermercado": "Mercadona",
-          "nombre_real": "Champú Plex Repair Deliplus cabello muy dañado",
+          "nombre_real": "Champú Curl Perfect Deliplus cabello rizado",
           "marca": "",
           "precio": 1.9,
           "unidad": "L",
@@ -36675,7 +36675,7 @@
         },
         {
           "supermercado": "Mercadona",
-          "nombre_real": "Champú Dermo Sensitive Deliplus cuero cabelludo sensible",
+          "nombre_real": "Champú Color Protect Deliplus cabello teñido",
           "marca": "",
           "precio": 1.9,
           "unidad": "L",
@@ -36684,7 +36684,7 @@
         },
         {
           "supermercado": "Mercadona",
-          "nombre_real": "Champú Color Protect Deliplus cabello teñido",
+          "nombre_real": "Champú Dermo Sensitive Deliplus cuero cabelludo sensible",
           "marca": "",
           "precio": 1.9,
           "unidad": "L",
@@ -38867,7 +38867,7 @@
         },
         {
           "supermercado": "Mercadona",
-          "nombre_real": "Dentífrico Blanqueador Bicarbonato Signal",
+          "nombre_real": "Dentífrico Protección Caries Colgate",
           "marca": "",
           "precio": 1.95,
           "unidad": "L",
@@ -38876,7 +38876,7 @@
         },
         {
           "supermercado": "Mercadona",
-          "nombre_real": "Dentífrico Protección Caries Colgate",
+          "nombre_real": "Dentífrico Blanqueador Bicarbonato Signal",
           "marca": "",
           "precio": 1.95,
           "unidad": "L",
@@ -40114,7 +40114,7 @@
         },
         {
           "supermercado": "Mercadona",
-          "nombre_real": "Desodorante invisible Deliplus antitranspirante",
+          "nombre_real": "Desodorante seda Deliplus antitranspirante",
           "marca": "",
           "precio": 1.65,
           "unidad": "L",
@@ -40123,7 +40123,7 @@
         },
         {
           "supermercado": "Mercadona",
-          "nombre_real": "Desodorante seda Deliplus antitranspirante",
+          "nombre_real": "Desodorante invisible Deliplus antitranspirante",
           "marca": "",
           "precio": 1.65,
           "unidad": "L",
