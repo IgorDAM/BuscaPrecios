@@ -1,5 +1,5 @@
 {
-  "generado_en": "2026-12-17T04:41:22+00:00",
+  "generado_en": "2026-12-17T12:27:40+00:00",
   "cp": "33012",
   "resultados": [
     {
@@ -328,15 +328,6 @@
           "unidad": "L",
           "precio_unidad": 1.66,
           "url": "https://www.alimerkaonline.es/10020740.html"
-        },
-        {
-          "supermercado": "Hipercor",
-          "nombre_real": "leche entera botella 1,5 l - President",
-          "marca": "president",
-          "precio": 1.68,
-          "unidad": "L",
-          "precio_unidad": 1.12,
-          "url": "https://www.hipercor.es/supermercado/B001020616500383-president-leche-entera-botella-15-l/"
         },
         {
           "supermercado": "Alimerka",
@@ -758,15 +749,6 @@
           "url": "https://www.hipercor.es/supermercado/B001020616400063-puleva-leche-semidesnatada-mas-ligera-que-una-semi-1-materia-grasa-sin-lactosa-botella-1-l/"
         },
         {
-          "supermercado": "Más y Más",
-          "nombre_real": "Leche semidesnatada PASCUAL 1L",
-          "marca": "PASCUAL",
-          "precio": 1.35,
-          "unidad": "L",
-          "precio_unidad": 1.35,
-          "url": "https://www.supermasymasonline.com/leche-semidesnatada-pascual-1l/0028332.html"
-        },
-        {
           "supermercado": "Alimerka",
           "nombre_real": "LECHE SEMIDESNATADA 1 LITRO",
           "marca": "PASCUAL",
@@ -783,6 +765,15 @@
           "unidad": "L",
           "precio_unidad": 1.39,
           "url": "https://www.alimerkaonline.es/22177.html"
+        },
+        {
+          "supermercado": "Más y Más",
+          "nombre_real": "Leche semidesnatada PASCUAL 1L",
+          "marca": "PASCUAL",
+          "precio": 1.39,
+          "unidad": "L",
+          "precio_unidad": 1.39,
+          "url": "https://www.supermasymasonline.com/leche-semidesnatada-pascual-1l/0028332.html"
         },
         {
           "supermercado": "Más y Más",
@@ -1375,15 +1366,6 @@
           "url": "https://www.hipercor.es/supermercado/B001020616400071-puleva-leche-desnatada-0-materia-grasa-sin-lactosa-botella-1-l/"
         },
         {
-          "supermercado": "Más y Más",
-          "nombre_real": "Leche desnatada PASCUAL 1L",
-          "marca": "PASCUAL",
-          "precio": 1.29,
-          "unidad": "L",
-          "precio_unidad": 1.29,
-          "url": "https://www.supermasymasonline.com/leche-desnatada-pascual-1l/0028333.html"
-        },
-        {
           "supermercado": "Hipercor",
           "nombre_real": "leche desnatada sin lactosa enriquecida en vitaminas A, D, E y ácido fólico brik 1 l - Kaiku",
           "marca": "kaiku",
@@ -1409,6 +1391,15 @@
           "unidad": "L",
           "precio_unidad": 1.35,
           "url": "https://www.alimerkaonline.es/22140.html"
+        },
+        {
+          "supermercado": "Más y Más",
+          "nombre_real": "Leche desnatada PASCUAL 1L",
+          "marca": "PASCUAL",
+          "precio": 1.35,
+          "unidad": "L",
+          "precio_unidad": 1.35,
+          "url": "https://www.supermasymasonline.com/leche-desnatada-pascual-1l/0028333.html"
         },
         {
           "supermercado": "Más y Más",
@@ -1749,15 +1740,6 @@
           "url": "https://www.hipercor.es/supermercado/B001020616400295-el-corte-ingles-leche-entera-sin-lactosa-enriquecida-con-vitaminas-a-d-e-y-b9-brik-1-l/"
         },
         {
-          "supermercado": "Más y Más",
-          "nombre_real": "Leche sin lactosa desnatada PULEVA 1L",
-          "marca": "PULEVA",
-          "precio": 1.25,
-          "unidad": "L",
-          "precio_unidad": 1.25,
-          "url": "https://www.supermasymasonline.com/leche-sin-lactosa-desnatada-puleva-1l/0028221.html"
-        },
-        {
           "supermercado": "Hipercor",
           "nombre_real": "leche desnatada sin lactosa 0% materia grasa 100% ingredientes naturales brik 1 l - Asturiana",
           "marca": "asturiana",
@@ -1804,12 +1786,12 @@
         },
         {
           "supermercado": "Más y Más",
-          "nombre_real": "Leche sin lactosa semidesnatada PULEVA 1L",
+          "nombre_real": "Leche sin lactosa desnatada PULEVA 1L",
           "marca": "PULEVA",
           "precio": 1.29,
           "unidad": "L",
           "precio_unidad": 1.29,
-          "url": "https://www.supermasymasonline.com/leche-sin-lactosa-semidesnatada-puleva-1l/0028213.html"
+          "url": "https://www.supermasymasonline.com/leche-sin-lactosa-desnatada-puleva-1l/0028221.html"
         },
         {
           "supermercado": "Más y Más",
@@ -1873,6 +1855,15 @@
           "unidad": "L",
           "precio_unidad": 1.35,
           "url": "https://www.hipercor.es/supermercado/B001020616400063-puleva-leche-semidesnatada-mas-ligera-que-una-semi-1-materia-grasa-sin-lactosa-botella-1-l/"
+        },
+        {
+          "supermercado": "Más y Más",
+          "nombre_real": "Leche sin lactosa semidesnatada PULEVA 1L",
+          "marca": "PULEVA",
+          "precio": 1.35,
+          "unidad": "L",
+          "precio_unidad": 1.35,
+          "url": "https://www.supermasymasonline.com/leche-sin-lactosa-semidesnatada-puleva-1l/0028213.html"
         },
         {
           "supermercado": "Más y Más",
@@ -3182,6 +3173,15 @@
           "url": ""
         },
         {
+          "supermercado": "Mercadona",
+          "nombre_real": "Yogur griego dulce Hacendado con dulce de leche, galleta y plátano",
+          "marca": "",
+          "precio": 1.85,
+          "unidad": "kg",
+          "precio_unidad": 2.47,
+          "url": ""
+        },
+        {
           "supermercado": "Alimerka",
           "nombre_real": "YOGUR GRIEGO STRACCIATELLA 110 G. PACK 4",
           "marca": "DANONE",
@@ -3221,36 +3221,36 @@
           "supermercado": "Más y Más",
           "nombre_real": "Yogur griego con lima DANONE 4x115g",
           "marca": "DANONE",
-          "precio": 1.95,
+          "precio": 1.89,
           "unidad": "kg",
-          "precio_unidad": 4.24,
+          "precio_unidad": 4.11,
           "url": "https://www.supermasymasonline.com/yogur-griego-con-lima-danone-4x115g/0030786.html"
-        },
-        {
-          "supermercado": "Más y Más",
-          "nombre_real": "Yogur griego con Stracciatella DANONE 4x115g",
-          "marca": "DANONE",
-          "precio": 1.95,
-          "unidad": "kg",
-          "precio_unidad": 4.24,
-          "url": "https://www.supermasymasonline.com/yogur-griego-con-stracciatella-danone-4x115g/0030785.html"
         },
         {
           "supermercado": "Más y Más",
           "nombre_real": "Yogur griego con fresa DANONE 4x110g",
           "marca": "DANONE",
-          "precio": 1.95,
+          "precio": 1.89,
           "unidad": "kg",
-          "precio_unidad": 4.43,
+          "precio_unidad": 4.3,
           "url": "https://www.supermasymasonline.com/yogur-griego-con-fresa-danone-4x110g/0030705.html"
+        },
+        {
+          "supermercado": "Más y Más",
+          "nombre_real": "Yogur griego con Stracciatella DANONE 4x115g",
+          "marca": "DANONE",
+          "precio": 1.89,
+          "unidad": "kg",
+          "precio_unidad": 4.11,
+          "url": "https://www.supermasymasonline.com/yogur-griego-con-stracciatella-danone-4x115g/0030785.html"
         },
         {
           "supermercado": "Más y Más",
           "nombre_real": "Yogur griego manzana y canela DANONE 4x110g",
           "marca": "DANONE",
-          "precio": 1.95,
+          "precio": 1.89,
           "unidad": "kg",
-          "precio_unidad": 4.43,
+          "precio_unidad": 4.3,
           "url": "https://www.supermasymasonline.com/yogur-griego-manzana-y-canela-danone-4x110g/0030702.html"
         },
         {
@@ -4615,15 +4615,6 @@
           "url": "https://www.supermasymasonline.com/mantequilla-ligera-facil-de-untar-arias-235g/0033530.html"
         },
         {
-          "supermercado": "Más y Más",
-          "nombre_real": "Mantequilla ligera PRESIDENT 250g",
-          "marca": "PRESIDENT",
-          "precio": 3.15,
-          "unidad": "kg",
-          "precio_unidad": 12.6,
-          "url": "https://www.supermasymasonline.com/mantequilla-ligera-president-250g/0028502.html"
-        },
-        {
           "supermercado": "Alimerka",
           "nombre_real": "MANTEQUILLA SIN LACTOSA 250 G.",
           "marca": "COVAP",
@@ -4676,6 +4667,15 @@
           "unidad": "kg",
           "precio_unidad": 14.2,
           "url": "https://www.supermasymasonline.com/mantequilla-tradicional-central-lechera-asturiana-250g/0028514.html"
+        },
+        {
+          "supermercado": "Más y Más",
+          "nombre_real": "Mantequilla ligera PRESIDENT 250g",
+          "marca": "PRESIDENT",
+          "precio": 3.59,
+          "unidad": "kg",
+          "precio_unidad": 14.36,
+          "url": "https://www.supermasymasonline.com/mantequilla-ligera-president-250g/0028502.html"
         },
         {
           "supermercado": "Hipercor",
@@ -7896,6 +7896,15 @@
         },
         {
           "supermercado": "Hipercor",
+          "nombre_real": "macarrones plumas nº 6 paquete 400 g - Gallo",
+          "marca": "gallo",
+          "precio": 0.99,
+          "unidad": "kg",
+          "precio_unidad": 2.48,
+          "url": "https://www.hipercor.es/supermercado/B001018003503887-gallo-macarrones-plumas-n-6-paquete-400-g/"
+        },
+        {
+          "supermercado": "Hipercor",
           "nombre_real": "macarrones plumas N.3 paquete 400 g - Gallo",
           "marca": "gallo",
           "precio": 1.19,
@@ -8127,15 +8136,6 @@
           "unidad": "kg",
           "precio_unidad": 3.4,
           "url": "https://www.hipercor.es/supermercado/B001018003502293-barilla-macarrones-penne-rigate-n73-caja-1-kg/"
-        },
-        {
-          "supermercado": "Hipercor",
-          "nombre_real": "macarrones con chorizo en salsa de tomate envase 300 g neto escurrido - Carretilla",
-          "marca": "carretilla",
-          "precio": 3.85,
-          "unidad": "kg",
-          "precio_unidad": 12.83,
-          "url": "https://www.hipercor.es/supermercado/B001018035400367-carretilla-macarrones-con-chorizo-en-salsa-de-tomate-envase-300-g-neto-escurrido/"
         }
       ]
     },
@@ -9170,6 +9170,15 @@
           "url": "https://www.hipercor.es/supermercado/B001018044800128-el-corte-ingles-aceite-de-oliva-suave-04-contiene-aceites-refinados-virgenes-y-20-de-virgen-extra-garrafa-5-l/"
         },
         {
+          "supermercado": "Mercadona",
+          "nombre_real": "Aceite de oliva virgen extra Hacendado",
+          "marca": "",
+          "precio": 17.5,
+          "unidad": "L",
+          "precio_unidad": 3.5,
+          "url": ""
+        },
+        {
           "supermercado": "Hipercor",
           "nombre_real": "aceite de oliva virgen extra garrafa 5 l - Carbonell",
           "marca": "carbonell",
@@ -9816,21 +9825,21 @@
         },
         {
           "supermercado": "Más y Más",
-          "nombre_real": "Sal ALTEZA gruesa 1kg",
-          "marca": "ALTEZA",
-          "precio": 0.45,
-          "unidad": "kg",
-          "precio_unidad": 0.45,
-          "url": "https://www.supermasymasonline.com/sal-alteza-gruesa-1kg/0015008.html"
-        },
-        {
-          "supermercado": "Más y Más",
           "nombre_real": "Sal ALTEZA fina 1kg",
           "marca": "ALTEZA",
           "precio": 0.45,
           "unidad": "kg",
           "precio_unidad": 0.45,
           "url": "https://www.supermasymasonline.com/sal-alteza-fina-1kg/0015007.html"
+        },
+        {
+          "supermercado": "Más y Más",
+          "nombre_real": "Sal ALTEZA gruesa 1kg",
+          "marca": "ALTEZA",
+          "precio": 0.45,
+          "unidad": "kg",
+          "precio_unidad": 0.45,
+          "url": "https://www.supermasymasonline.com/sal-alteza-gruesa-1kg/0015008.html"
         },
         {
           "supermercado": "Alimerka",
@@ -10187,15 +10196,6 @@
           "unidad": "kg",
           "precio_unidad": 0.85,
           "url": "https://www.supermasymasonline.com/azucar-blanco-alteza-1kg/0002012.html"
-        },
-        {
-          "supermercado": "Más y Más",
-          "nombre_real": "Azúcar vainillado ALTEZA tarro 65g",
-          "marca": "ALTEZA",
-          "precio": 0.89,
-          "unidad": "kg",
-          "precio_unidad": 13.69,
-          "url": "https://www.supermasymasonline.com/azucar-vainillado-alteza-tarro-65g/0015703.html"
         },
         {
           "supermercado": "Hipercor",
@@ -12438,15 +12438,6 @@
           "url": "https://www.supermasymasonline.com/jamon-cocido-big-storico-la-quercia-120g/0033842.html"
         },
         {
-          "supermercado": "Hipercor",
-          "nombre_real": "jamón cocido extra selección en lonchas envase 350 g - El Corte Ingles Selection",
-          "marca": "el corte ingles selection",
-          "precio": 5.25,
-          "unidad": "kg",
-          "precio_unidad": 15.0,
-          "url": "https://www.hipercor.es/supermercado/B001018381600370-el-corte-ingles-selection-jamon-cocido-extra-seleccion-en-lonchas-envase-350-g/"
-        },
-        {
           "supermercado": "Más y Más",
           "nombre_real": "Jamon cocido ALMIREZ loncha 500g",
           "marca": "ALMIREZ",
@@ -13476,21 +13467,21 @@
         },
         {
           "supermercado": "Más y Más",
-          "nombre_real": "Salchichas Frankfurt Big Classic EL POZO 3x200g",
-          "marca": "EL POZO",
-          "precio": 2.5,
-          "unidad": "kg",
-          "precio_unidad": 4.17,
-          "url": "https://www.supermasymasonline.com/salchichas-frankfurt-big-classic-el-pozo-3x200g/0033326.html"
-        },
-        {
-          "supermercado": "Más y Más",
           "nombre_real": "Salchichas Frankfurt Big queso EL POZO 3x200g",
           "marca": "EL POZO",
           "precio": 2.5,
           "unidad": "kg",
           "precio_unidad": 4.17,
           "url": "https://www.supermasymasonline.com/salchichas-frankfurt-big-queso-el-pozo-3x200g/0033327.html"
+        },
+        {
+          "supermercado": "Más y Más",
+          "nombre_real": "Salchichas Frankfurt Big Classic EL POZO 3x200g",
+          "marca": "EL POZO",
+          "precio": 2.5,
+          "unidad": "kg",
+          "precio_unidad": 4.17,
+          "url": "https://www.supermasymasonline.com/salchichas-frankfurt-big-classic-el-pozo-3x200g/0033326.html"
         },
         {
           "supermercado": "Hipercor",
@@ -15214,15 +15205,6 @@
         },
         {
           "supermercado": "Más y Más",
-          "nombre_real": "Salmón ahumado noruego marinado 80g",
-          "marca": "ALTEZA",
-          "precio": 3.5,
-          "unidad": "kg",
-          "precio_unidad": 43.75,
-          "url": "https://www.supermasymasonline.com/salmon-ahumado-noruego-marinado-80g/0040480.html"
-        },
-        {
-          "supermercado": "Más y Más",
           "nombre_real": "Ensaladilla rusa sin atún ENSALANDIA 880g",
           "marca": "ENSALANDIA",
           "precio": 3.55,
@@ -15466,21 +15448,21 @@
         },
         {
           "supermercado": "Más y Más",
-          "nombre_real": "Gulas con gambas al ajillo al minuto LA GULA DEL NORTE 130g",
-          "marca": "LA GULA DEL NORTE",
-          "precio": 3.99,
-          "unidad": "kg",
-          "precio_unidad": 30.69,
-          "url": "https://www.supermasymasonline.com/gulas-con-gambas-al-ajillo-al-minuto-la-gula-del-norte-130g/0006914.html"
-        },
-        {
-          "supermercado": "Más y Más",
           "nombre_real": "Gulas al ajillo al minuto LA GULA DEL NORTE 130g",
           "marca": "LA GULA DEL NORTE",
           "precio": 3.99,
           "unidad": "kg",
           "precio_unidad": 30.69,
           "url": "https://www.supermasymasonline.com/gulas-al-ajillo-al-minuto-la-gula-del-norte-130g/0006915.html"
+        },
+        {
+          "supermercado": "Más y Más",
+          "nombre_real": "Gulas con gambas al ajillo al minuto LA GULA DEL NORTE 130g",
+          "marca": "LA GULA DEL NORTE",
+          "precio": 3.99,
+          "unidad": "kg",
+          "precio_unidad": 30.69,
+          "url": "https://www.supermasymasonline.com/gulas-con-gambas-al-ajillo-al-minuto-la-gula-del-norte-130g/0006914.html"
         },
         {
           "supermercado": "Mercadona",
@@ -16041,6 +16023,24 @@
           "url": "https://www.supermasymasonline.com/cola-de-gambon-crudo-pelado-y-desvenado-artiq-200g/0045190.html"
         },
         {
+          "supermercado": "Mercadona",
+          "nombre_real": "Calamar troceado limpio Hacendado congelado",
+          "marca": "",
+          "precio": 5.7,
+          "unidad": "kg",
+          "precio_unidad": 12.0,
+          "url": ""
+        },
+        {
+          "supermercado": "Mercadona",
+          "nombre_real": "Sepia faraónica troceada limpia Hacendado congelada",
+          "marca": "",
+          "precio": 5.7,
+          "unidad": "kg",
+          "precio_unidad": 15.83,
+          "url": ""
+        },
+        {
           "supermercado": "Hipercor",
           "nombre_real": "empanadillas de gambas bolsa 400 g - Vici Gyoza",
           "marca": "vici gyoza",
@@ -16084,24 +16084,6 @@
           "unidad": "kg",
           "precio_unidad": 32.5,
           "url": "https://www.supermasymasonline.com/filetes-de-lubina-exkimo-180g/0045194.html"
-        },
-        {
-          "supermercado": "Mercadona",
-          "nombre_real": "Calamar troceado limpio Hacendado congelado",
-          "marca": "",
-          "precio": 5.9,
-          "unidad": "kg",
-          "precio_unidad": 12.42,
-          "url": ""
-        },
-        {
-          "supermercado": "Mercadona",
-          "nombre_real": "Sepia faraónica troceada limpia Hacendado congelada",
-          "marca": "",
-          "precio": 5.9,
-          "unidad": "kg",
-          "precio_unidad": 16.39,
-          "url": ""
         },
         {
           "supermercado": "Alimerka",
@@ -18521,9 +18503,9 @@
           "supermercado": "Más y Más",
           "nombre_real": "Patata cachelos IGP Galicia b. 3kg",
           "marca": "",
-          "precio": 4.99,
+          "precio": 4.95,
           "unidad": "kg",
-          "precio_unidad": 1.66,
+          "precio_unidad": 1.65,
           "url": "https://www.supermasymasonline.com/patata-cachelos-igp-galicia-b.-3kg/0049013.html"
         },
         {
@@ -18821,21 +18803,21 @@
         },
         {
           "supermercado": "Más y Más",
-          "nombre_real": "Cebolla chata malla 1kg",
-          "marca": "",
-          "precio": 2.45,
-          "unidad": "kg",
-          "precio_unidad": 2.45,
-          "url": "https://www.supermasymasonline.com/cebolla-chata-malla-1kg/0049211.html"
-        },
-        {
-          "supermercado": "Más y Más",
           "nombre_real": "Cebolla chata granel, kg",
           "marca": "",
           "precio": 2.45,
           "unidad": "kg",
           "precio_unidad": 2.45,
           "url": "https://www.supermasymasonline.com/cebolla-chata-granel--kg/0049205.html"
+        },
+        {
+          "supermercado": "Más y Más",
+          "nombre_real": "Cebolla chata malla 1kg",
+          "marca": "",
+          "precio": 2.45,
+          "unidad": "kg",
+          "precio_unidad": 2.45,
+          "url": "https://www.supermasymasonline.com/cebolla-chata-malla-1kg/0049211.html"
         },
         {
           "supermercado": "Hipercor",
@@ -19614,21 +19596,21 @@
         },
         {
           "supermercado": "Más y Más",
-          "nombre_real": "Tomate frito SOLÍS 360g",
-          "marca": "SOLÍS",
-          "precio": 1.49,
-          "unidad": "kg",
-          "precio_unidad": 4.14,
-          "url": "https://www.supermasymasonline.com/tomate-frito-solis-360g/0004709.html"
-        },
-        {
-          "supermercado": "Más y Más",
           "nombre_real": "Tomate Natural IBERITOS 4x22g",
           "marca": "IBERITOS",
           "precio": 1.49,
           "unidad": "kg",
           "precio_unidad": 16.93,
           "url": "https://www.supermasymasonline.com/tomate-natural-iberitos-4x22g/0004834.html"
+        },
+        {
+          "supermercado": "Más y Más",
+          "nombre_real": "Tomate frito SOLÍS 360g",
+          "marca": "SOLÍS",
+          "precio": 1.49,
+          "unidad": "kg",
+          "precio_unidad": 4.14,
+          "url": "https://www.supermasymasonline.com/tomate-frito-solis-360g/0004709.html"
         },
         {
           "supermercado": "Alimerka",
@@ -20420,15 +20402,6 @@
         },
         {
           "supermercado": "Más y Más",
-          "nombre_real": "Pimiento tricolor Rojo,amarillo,verde butti 500g",
-          "marca": "",
-          "precio": 2.65,
-          "unidad": "kg",
-          "precio_unidad": 5.3,
-          "url": "https://www.supermasymasonline.com/pimiento-tricolor-rojo-amarillo-verde-butti-500g/0047599.html"
-        },
-        {
-          "supermercado": "Más y Más",
           "nombre_real": "Pimientos asados del Mediterráneo en tiras DELICIAS 250g",
           "marca": "DELICIAS",
           "precio": 2.69,
@@ -20491,6 +20464,15 @@
           "url": "https://www.alimerkaonline.es/10029752.html"
         },
         {
+          "supermercado": "Más y Más",
+          "nombre_real": "Pimiento tricolor Rojo,amarillo,verde butti 500g",
+          "marca": "",
+          "precio": 2.99,
+          "unidad": "kg",
+          "precio_unidad": 5.98,
+          "url": "https://www.supermasymasonline.com/pimiento-tricolor-rojo-amarillo-verde-butti-500g/0047599.html"
+        },
+        {
           "supermercado": "Hipercor",
           "nombre_real": "pimientos morrones extra 3 lata 60 g neto escurrido - Martinez",
           "marca": "martinez",
@@ -20509,21 +20491,30 @@
           "url": "https://www.supermasymasonline.com/pimiento-baigorri-najerano-350g/0004660.html"
         },
         {
+          "supermercado": "Hipercor",
+          "nombre_real": "pimientos del piquillo enteros frasco 225 g neto escurrido - Carretilla",
+          "marca": "carretilla",
+          "precio": 3.35,
+          "unidad": "kg",
+          "precio_unidad": 14.89,
+          "url": "https://www.hipercor.es/supermercado/B001018026100737-carretilla-pimientos-del-piquillo-enteros-frasco-225-g-neto-escurrido/"
+        },
+        {
           "supermercado": "Más y Más",
           "nombre_real": "Pimientos verdes kg",
           "marca": "",
-          "precio": 3.65,
+          "precio": 3.75,
           "unidad": "kg",
-          "precio_unidad": 3.65,
+          "precio_unidad": 3.75,
           "url": "https://www.supermasymasonline.com/pimientos-verdes-kg/0047602.html"
         },
         {
           "supermercado": "Más y Más",
           "nombre_real": "Pimientos rojos kg",
           "marca": "",
-          "precio": 3.75,
+          "precio": 3.95,
           "unidad": "kg",
-          "precio_unidad": 3.75,
+          "precio_unidad": 3.95,
           "url": "https://www.supermasymasonline.com/pimientos-rojos-kg/0047601.html"
         },
         {
@@ -21926,21 +21917,21 @@
         },
         {
           "supermercado": "Más y Más",
-          "nombre_real": "Pera ercolini, kg",
-          "marca": "",
-          "precio": 2.95,
-          "unidad": "kg",
-          "precio_unidad": 2.95,
-          "url": "https://www.supermasymasonline.com/pera-ercolini--kg/0047026.html"
-        },
-        {
-          "supermercado": "Más y Más",
           "nombre_real": "Pera elliot, kg",
           "marca": "",
           "precio": 2.95,
           "unidad": "kg",
           "precio_unidad": 2.95,
           "url": "https://www.supermasymasonline.com/pera-elliot--kg/0047023.html"
+        },
+        {
+          "supermercado": "Más y Más",
+          "nombre_real": "Pera ercolini, kg",
+          "marca": "",
+          "precio": 2.95,
+          "unidad": "kg",
+          "precio_unidad": 2.95,
+          "url": "https://www.supermasymasonline.com/pera-ercolini--kg/0047026.html"
         },
         {
           "supermercado": "Hipercor",
@@ -22180,6 +22171,15 @@
           "unidad": "kg",
           "precio_unidad": 9.0,
           "url": "https://www.alimerkaonline.es/10015934.html"
+        },
+        {
+          "supermercado": "Más y Más",
+          "nombre_real": "Fresa caja",
+          "marca": "",
+          "precio": 4.75,
+          "unidad": "",
+          "precio_unidad": null,
+          "url": "https://www.supermasymasonline.com/fresa-caja/0047099.html"
         },
         {
           "supermercado": "Más y Más",
@@ -24700,6 +24700,15 @@
         },
         {
           "supermercado": "Más y Más",
+          "nombre_real": "Galletas con Fibra Zero GULLÓN 170g",
+          "marca": "GULLÓN",
+          "precio": 1.99,
+          "unidad": "kg",
+          "precio_unidad": 11.71,
+          "url": "https://www.supermasymasonline.com/galletas-con-fibra-zero-gullon-170g/0009218.html"
+        },
+        {
+          "supermercado": "Más y Más",
           "nombre_real": "Galleta con chocolate Zero GULLÓN 250g",
           "marca": "GULLÓN",
           "precio": 1.99,
@@ -24715,15 +24724,6 @@
           "unidad": "kg",
           "precio_unidad": 13.27,
           "url": "https://www.supermasymasonline.com/galletas-sabor-vainilla-lotus-biscoff-150g/0009098.html"
-        },
-        {
-          "supermercado": "Más y Más",
-          "nombre_real": "Galletas con Fibra Zero GULLÓN 170g",
-          "marca": "GULLÓN",
-          "precio": 1.99,
-          "unidad": "kg",
-          "precio_unidad": 11.71,
-          "url": "https://www.supermasymasonline.com/galletas-con-fibra-zero-gullon-170g/0009218.html"
         },
         {
           "supermercado": "Más y Más",
@@ -24898,21 +24898,21 @@
         },
         {
           "supermercado": "Más y Más",
-          "nombre_real": "Galletas maria ligera GULLÓN 400g",
-          "marca": "GULLÓN",
-          "precio": 2.5,
-          "unidad": "kg",
-          "precio_unidad": 6.25,
-          "url": "https://www.supermasymasonline.com/galletas-maria-ligera-gullon-400g/0009209.html"
-        },
-        {
-          "supermercado": "Más y Más",
           "nombre_real": "Galletas Mini Wafers MILKA 110g",
           "marca": "MILKA",
           "precio": 2.5,
           "unidad": "kg",
           "precio_unidad": 22.73,
           "url": "https://www.supermasymasonline.com/galletas-mini-wafers-milka-110g/0009389.html"
+        },
+        {
+          "supermercado": "Más y Más",
+          "nombre_real": "Galletas maria ligera GULLÓN 400g",
+          "marca": "GULLÓN",
+          "precio": 2.5,
+          "unidad": "kg",
+          "precio_unidad": 6.25,
+          "url": "https://www.supermasymasonline.com/galletas-maria-ligera-gullon-400g/0009209.html"
         },
         {
           "supermercado": "Más y Más",
@@ -25339,21 +25339,21 @@
         },
         {
           "supermercado": "Más y Más",
-          "nombre_real": "Galletas Original CHIPS AHOY! 256g",
-          "marca": "CHIPS AHOY",
-          "precio": 3.99,
-          "unidad": "kg",
-          "precio_unidad": 15.59,
-          "url": "https://www.supermasymasonline.com/galletas-original-chips-ahoy%21-256g/0009732.html"
-        },
-        {
-          "supermercado": "Más y Más",
           "nombre_real": "Galleta TOSTA RICA CUÉTARA 760g",
           "marca": "TOSTA RICA",
           "precio": 3.99,
           "unidad": "kg",
           "precio_unidad": 5.25,
           "url": "https://www.supermasymasonline.com/galleta-tosta-rica-cuetara-760g/0009613.html"
+        },
+        {
+          "supermercado": "Más y Más",
+          "nombre_real": "Galletas Original CHIPS AHOY! 256g",
+          "marca": "CHIPS AHOY",
+          "precio": 3.99,
+          "unidad": "kg",
+          "precio_unidad": 15.59,
+          "url": "https://www.supermasymasonline.com/galletas-original-chips-ahoy%21-256g/0009732.html"
         },
         {
           "supermercado": "Más y Más",
@@ -26947,21 +26947,21 @@
         },
         {
           "supermercado": "Más y Más",
-          "nombre_real": "Infusión Quemagrasa ALTEZA 20uds",
-          "marca": "ALTEZA",
-          "precio": 1.05,
-          "unidad": "ud",
-          "precio_unidad": 0.05,
-          "url": "https://www.supermasymasonline.com/infusion-quemagrasa-alteza-20uds/0007945.html"
-        },
-        {
-          "supermercado": "Más y Más",
           "nombre_real": "Infusión de hinojo ALTEZA 20uds",
           "marca": "ALTEZA",
           "precio": 1.05,
           "unidad": "ud",
           "precio_unidad": 0.05,
           "url": "https://www.supermasymasonline.com/infusion-de-hinojo-alteza-20uds/0007927.html"
+        },
+        {
+          "supermercado": "Más y Más",
+          "nombre_real": "Infusión Quemagrasa ALTEZA 20uds",
+          "marca": "ALTEZA",
+          "precio": 1.05,
+          "unidad": "ud",
+          "precio_unidad": 0.05,
+          "url": "https://www.supermasymasonline.com/infusion-quemagrasa-alteza-20uds/0007945.html"
         },
         {
           "supermercado": "Más y Más",
@@ -27298,21 +27298,21 @@
         },
         {
           "supermercado": "Más y Más",
-          "nombre_real": "Infusión Digestive POMPADOUR 20 sobres",
-          "marca": "POMPADOUR",
-          "precio": 2.99,
-          "unidad": "",
-          "precio_unidad": null,
-          "url": "https://www.supermasymasonline.com/infusion-digestive-pompadour-20-sobres/0007920.html"
-        },
-        {
-          "supermercado": "Más y Más",
           "nombre_real": "Infusión valeriana POMPADOUR 20 sobres",
           "marca": "POMPADOUR",
           "precio": 2.99,
           "unidad": "",
           "precio_unidad": null,
           "url": "https://www.supermasymasonline.com/infusion-valeriana-pompadour-20-sobres/0007982.html"
+        },
+        {
+          "supermercado": "Más y Más",
+          "nombre_real": "Infusión Digestive POMPADOUR 20 sobres",
+          "marca": "POMPADOUR",
+          "precio": 2.99,
+          "unidad": "",
+          "precio_unidad": null,
+          "url": "https://www.supermasymasonline.com/infusion-digestive-pompadour-20-sobres/0007920.html"
         },
         {
           "supermercado": "Más y Más",
@@ -27779,15 +27779,6 @@
           "url": "https://www.alimerkaonline.es/764003.html"
         },
         {
-          "supermercado": "Mercadona",
-          "nombre_real": "Agua mineral grande Liviana",
-          "marca": "",
-          "precio": 0.73,
-          "unidad": "L",
-          "precio_unidad": 0.36,
-          "url": ""
-        },
-        {
           "supermercado": "Alimerka",
           "nombre_real": "AGUA MINERAL 1,5 LITROS",
           "marca": "BEZOYA",
@@ -27893,6 +27884,15 @@
           "precio": 0.85,
           "unidad": "L",
           "precio_unidad": 0.57,
+          "url": ""
+        },
+        {
+          "supermercado": "Mercadona",
+          "nombre_real": "Agua mineral grande Liviana",
+          "marca": "",
+          "precio": 0.85,
+          "unidad": "L",
+          "precio_unidad": 0.42,
           "url": ""
         },
         {
@@ -28311,20 +28311,20 @@
         },
         {
           "supermercado": "Mercadona",
-          "nombre_real": "Agua mineral grande Liviana",
-          "marca": "",
-          "precio": 4.38,
-          "unidad": "L",
-          "precio_unidad": 0.36,
-          "url": ""
-        },
-        {
-          "supermercado": "Mercadona",
           "nombre_real": "Agua mineral grande Solán de Cabras",
           "marca": "",
           "precio": 5.1,
           "unidad": "L",
           "precio_unidad": 0.57,
+          "url": ""
+        },
+        {
+          "supermercado": "Mercadona",
+          "nombre_real": "Agua mineral grande Liviana",
+          "marca": "",
+          "precio": 5.1,
+          "unidad": "L",
+          "precio_unidad": 0.42,
           "url": ""
         },
         {
@@ -28574,24 +28574,6 @@
           "unidad": "L",
           "precio_unidad": 3.09,
           "url": "https://www.hipercor.es/supermercado/B001018658601929-hohes-c-zumo-de-naranja-maracuya-y-caqui-enriquecido-con-vitamina-d-a-partir-de-concentrado-botella-1-l/"
-        },
-        {
-          "supermercado": "Hipercor",
-          "nombre_real": "zumo de naranja, uva, lima, manzana enriquecido con Magnesio a partir de concentrado botella 1 l - Hohes C",
-          "marca": "hohes c",
-          "precio": 3.09,
-          "unidad": "L",
-          "precio_unidad": 3.09,
-          "url": "https://www.hipercor.es/supermercado/B001018658601937-hohes-c-zumo-de-naranja-uva-lima-manzana-enriquecido-con-magnesio-a-partir-de-concentrado-botella-1-l/"
-        },
-        {
-          "supermercado": "Hipercor",
-          "nombre_real": "zumo de naranja a partir de concentrado 100% Premium botella 1 l - Granini",
-          "marca": "granini",
-          "precio": 3.15,
-          "unidad": "L",
-          "precio_unidad": 3.15,
-          "url": "https://www.hipercor.es/supermercado/B001018633602620-granini-zumo-de-naranja-a-partir-de-concentrado-100-premium-botella-1-l/"
         },
         {
           "supermercado": "Alimerka",
@@ -29460,21 +29442,21 @@
         },
         {
           "supermercado": "Más y Más",
-          "nombre_real": "Cerveza MAHOU clasica lata 33cl",
-          "marca": "MAHOU",
-          "precio": 0.79,
-          "unidad": "L",
-          "precio_unidad": 2.39,
-          "url": "https://www.supermasymasonline.com/cerveza-mahou-clasica-lata-33cl/0057028.html"
-        },
-        {
-          "supermercado": "Más y Más",
           "nombre_real": "Cerveza MAHOU sin lata 33cl",
           "marca": "MAHOU",
           "precio": 0.79,
           "unidad": "L",
           "precio_unidad": 2.39,
           "url": "https://www.supermasymasonline.com/cerveza-mahou-sin-lata-33cl/0057113.html"
+        },
+        {
+          "supermercado": "Más y Más",
+          "nombre_real": "Cerveza MAHOU clasica lata 33cl",
+          "marca": "MAHOU",
+          "precio": 0.79,
+          "unidad": "L",
+          "precio_unidad": 2.39,
+          "url": "https://www.supermasymasonline.com/cerveza-mahou-clasica-lata-33cl/0057028.html"
         },
         {
           "supermercado": "Más y Más",
@@ -29622,21 +29604,21 @@
         },
         {
           "supermercado": "Más y Más",
-          "nombre_real": "Cerveza ESTRELLA DAMM lata 33cl",
-          "marca": "ESTRELLA DAMM",
-          "precio": 0.89,
-          "unidad": "L",
-          "precio_unidad": 2.7,
-          "url": "https://www.supermasymasonline.com/cerveza-estrella-damm-lata-33cl/0057024.html"
-        },
-        {
-          "supermercado": "Más y Más",
           "nombre_real": "Cerveza ALHAMBRA Especial lata 33cl",
           "marca": "ALHAMBRA",
           "precio": 0.89,
           "unidad": "L",
           "precio_unidad": 2.7,
           "url": "https://www.supermasymasonline.com/cerveza-alhambra-especial-lata-33cl/0057040.html"
+        },
+        {
+          "supermercado": "Más y Más",
+          "nombre_real": "Cerveza ESTRELLA DAMM lata 33cl",
+          "marca": "ESTRELLA DAMM",
+          "precio": 0.89,
+          "unidad": "L",
+          "precio_unidad": 2.7,
+          "url": "https://www.supermasymasonline.com/cerveza-estrella-damm-lata-33cl/0057024.html"
         },
         {
           "supermercado": "Más y Más",
@@ -31129,15 +31111,6 @@
           "url": "https://www.supermasymasonline.com/vino-tinto-doca-rioja-campo-gules-750ml/0061227.html"
         },
         {
-          "supermercado": "Más y Más",
-          "nombre_real": "Vino tinto Reserva DO La Mancha VIÑA ALCAZABA 750ml",
-          "marca": "VIÑA ALCAZABA",
-          "precio": 2.69,
-          "unidad": "L",
-          "precio_unidad": 3.59,
-          "url": "https://www.supermasymasonline.com/vino-tinto-reserva-do-la-mancha-vi%C3%B1a-alcazaba-750ml/0061819.html"
-        },
-        {
           "supermercado": "Mercadona",
           "nombre_real": "Vino tinto cosecha Comportillo DO Rioja",
           "marca": "",
@@ -32057,21 +32030,21 @@
         },
         {
           "supermercado": "Más y Más",
-          "nombre_real": "Vino tinto 24 meses DO Ribera del Duero PORTIA 750ml",
-          "marca": "PORTIA",
-          "precio": 12.95,
-          "unidad": "L",
-          "precio_unidad": 17.27,
-          "url": "https://www.supermasymasonline.com/vino-tinto-24-meses-do-ribera-del-duero-portia-750ml/0061719.html"
-        },
-        {
-          "supermercado": "Más y Más",
           "nombre_real": "Vino tinto Viñedos de Altura DO Ribera del Duero BARDOS 750ml",
           "marca": "BARDOS",
           "precio": 12.95,
           "unidad": "L",
           "precio_unidad": 17.27,
           "url": "https://www.supermasymasonline.com/vino-tinto-vi%C3%B1edos-de-altura-do-ribera-del-duero-bardos-750ml/0061752.html"
+        },
+        {
+          "supermercado": "Más y Más",
+          "nombre_real": "Vino tinto 24 meses DO Ribera del Duero PORTIA 750ml",
+          "marca": "PORTIA",
+          "precio": 12.95,
+          "unidad": "L",
+          "precio_unidad": 17.27,
+          "url": "https://www.supermasymasonline.com/vino-tinto-24-meses-do-ribera-del-duero-portia-750ml/0061719.html"
         },
         {
           "supermercado": "Hipercor",
@@ -32757,6 +32730,15 @@
           "unidad": "Unidad",
           "precio_unidad": 0.09,
           "url": "https://www.hipercor.es/supermercado/B001028023600191-el-corte-ingles-papel-vegetal-para-cocinar-en-horno-y-microondas-envase-20-unidades/"
+        },
+        {
+          "supermercado": "Hipercor",
+          "nombre_real": "papel de cocina 2 capas envase 4 rollos - El Corte Ingles",
+          "marca": "el corte ingles",
+          "precio": 1.99,
+          "unidad": "Unidad",
+          "precio_unidad": 0.5,
+          "url": "https://www.hipercor.es/supermercado/B001028022202130-el-corte-ingles-papel-de-cocina-2-capas-envase-4-rollos/"
         },
         {
           "supermercado": "Alimerka",
@@ -34035,21 +34017,21 @@
         },
         {
           "supermercado": "Más y Más",
-          "nombre_real": "Suavizante concentrado spring rose DISICLIN 80lavados",
-          "marca": "DISICLIN",
-          "precio": 2.49,
-          "unidad": "",
-          "precio_unidad": null,
-          "url": "https://www.supermasymasonline.com/suavizante-concentrado-spring-rose-disiclin-80lavados/0068797.html"
-        },
-        {
-          "supermercado": "Más y Más",
           "nombre_real": "Suavizante concentrado oceanic DISICLIN 80 lavados",
           "marca": "DISICLIN",
           "precio": 2.49,
           "unidad": "",
           "precio_unidad": null,
           "url": "https://www.supermasymasonline.com/suavizante-concentrado-oceanic-disiclin-80-lavados/0068796.html"
+        },
+        {
+          "supermercado": "Más y Más",
+          "nombre_real": "Suavizante concentrado spring rose DISICLIN 80lavados",
+          "marca": "DISICLIN",
+          "precio": 2.49,
+          "unidad": "",
+          "precio_unidad": null,
+          "url": "https://www.supermasymasonline.com/suavizante-concentrado-spring-rose-disiclin-80lavados/0068797.html"
         },
         {
           "supermercado": "Alimerka",
@@ -34795,15 +34777,6 @@
           "url": "https://www.hipercor.es/supermercado/B001028013201778-fairy-lavavajillas-a-mano-concentrado-original-ultra-poder-botella-650-ml/"
         },
         {
-          "supermercado": "Mercadona",
-          "nombre_real": "Lavavajillas Total Somat en gel 5 en 1",
-          "marca": "",
-          "precio": 4.55,
-          "unidad": "L",
-          "precio_unidad": 7.9,
-          "url": ""
-        },
-        {
           "supermercado": "Hipercor",
           "nombre_real": "lavavajillas a mano concentrado Ultra Original botella 1250 ml - Fairy",
           "marca": "fairy",
@@ -34856,6 +34829,15 @@
           "unidad": "L",
           "precio_unidad": 7.05,
           "url": "https://www.hipercor.es/supermercado/B001028013202586-fairy-lavavajillas-a-mano-concentrado-maxi-poder-tecnologia-anti-goteo-botella-730-ml/"
+        },
+        {
+          "supermercado": "Mercadona",
+          "nombre_real": "Lavavajillas Total Somat en gel 5 en 1",
+          "marca": "",
+          "precio": 5.25,
+          "unidad": "L",
+          "precio_unidad": 9.11,
+          "url": ""
         },
         {
           "supermercado": "Más y Más",
@@ -35021,6 +35003,15 @@
         },
         {
           "supermercado": "Más y Más",
+          "nombre_real": "Lavavajillas pastillas FINISH Ultimate Plus 15+15 lavados",
+          "marca": "FINISH",
+          "precio": 9.99,
+          "unidad": "",
+          "precio_unidad": null,
+          "url": "https://www.supermasymasonline.com/lavavajillas-pastillas-finish-ultimate-plus-15-15-lavados/0069421.html"
+        },
+        {
+          "supermercado": "Más y Más",
           "nombre_real": "Lavavajillas Platinum Plus limón FAIRY 15+15 cápsulas",
           "marca": "FAIRY",
           "precio": 9.99,
@@ -35036,15 +35027,6 @@
           "unidad": "",
           "precio_unidad": null,
           "url": "https://www.supermasymasonline.com/lavavajillas-pastillas-todo-en-1-finish-35-13-lavados/0069430.html"
-        },
-        {
-          "supermercado": "Más y Más",
-          "nombre_real": "Lavavajillas pastillas FINISH Ultimate Plus 15+15 lavados",
-          "marca": "FINISH",
-          "precio": 9.99,
-          "unidad": "",
-          "precio_unidad": null,
-          "url": "https://www.supermasymasonline.com/lavavajillas-pastillas-finish-ultimate-plus-15-15-lavados/0069421.html"
         },
         {
           "supermercado": "Alimerka",
@@ -36792,21 +36774,21 @@
         },
         {
           "supermercado": "Más y Más",
-          "nombre_real": "Champu detox para cabello graso con extracto de pepino y limon CROWE 400ml",
-          "marca": "CROWE",
-          "precio": 1.9,
-          "unidad": "L",
-          "precio_unidad": 4.75,
-          "url": "https://www.supermasymasonline.com/champu-detox-para-cabello-graso-con-extracto-de-pepino-y-limon-crowe-400ml/0078597.html"
-        },
-        {
-          "supermercado": "Más y Más",
           "nombre_real": "Champu Classic para cabello normal con extracto de pomelo y limon CROWE 400ml",
           "marca": "CROWE",
           "precio": 1.9,
           "unidad": "L",
           "precio_unidad": 4.75,
           "url": "https://www.supermasymasonline.com/champu-classic-para-cabello-normal-con-extracto-de-pomelo-y-limon-crowe-400ml/0078595.html"
+        },
+        {
+          "supermercado": "Más y Más",
+          "nombre_real": "Champu detox para cabello graso con extracto de pepino y limon CROWE 400ml",
+          "marca": "CROWE",
+          "precio": 1.9,
+          "unidad": "L",
+          "precio_unidad": 4.75,
+          "url": "https://www.supermasymasonline.com/champu-detox-para-cabello-graso-con-extracto-de-pepino-y-limon-crowe-400ml/0078597.html"
         },
         {
           "supermercado": "Más y Más",
@@ -37593,21 +37575,21 @@
         },
         {
           "supermercado": "Más y Más",
-          "nombre_real": "Champú dream long ELVIVE 370ml",
-          "marca": "ELVIVE",
-          "precio": 4.75,
-          "unidad": "L",
-          "precio_unidad": 12.84,
-          "url": "https://www.supermasymasonline.com/champu-dream-long-elvive-370ml/0078855.html"
-        },
-        {
-          "supermercado": "Más y Más",
           "nombre_real": "Champú full resistencia ELVIVE 370ml",
           "marca": "ELVIVE",
           "precio": 4.75,
           "unidad": "L",
           "precio_unidad": 12.84,
           "url": "https://www.supermasymasonline.com/champu-full-resistencia-elvive-370ml/0078877.html"
+        },
+        {
+          "supermercado": "Más y Más",
+          "nombre_real": "Champú dream long ELVIVE 370ml",
+          "marca": "ELVIVE",
+          "precio": 4.75,
+          "unidad": "L",
+          "precio_unidad": 12.84,
+          "url": "https://www.supermasymasonline.com/champu-dream-long-elvive-370ml/0078855.html"
         },
         {
           "supermercado": "Más y Más",
@@ -38408,21 +38390,21 @@
         },
         {
           "supermercado": "Más y Más",
-          "nombre_real": "Maravilla GALLO 450g",
-          "marca": "GALLO",
-          "precio": 1.2,
-          "unidad": "kg",
-          "precio_unidad": 2.67,
-          "url": "https://www.supermasymasonline.com/maravilla-gallo-450g/0019105.html"
-        },
-        {
-          "supermercado": "Más y Más",
           "nombre_real": "Estrellas GALLO 450g",
           "marca": "GALLO",
           "precio": 1.2,
           "unidad": "kg",
           "precio_unidad": 2.67,
           "url": "https://www.supermasymasonline.com/estrellas-gallo-450g/0019113.html"
+        },
+        {
+          "supermercado": "Más y Más",
+          "nombre_real": "Maravilla GALLO 450g",
+          "marca": "GALLO",
+          "precio": 1.2,
+          "unidad": "kg",
+          "precio_unidad": 2.67,
+          "url": "https://www.supermasymasonline.com/maravilla-gallo-450g/0019105.html"
         },
         {
           "supermercado": "Más y Más",
@@ -38714,21 +38696,21 @@
         },
         {
           "supermercado": "Más y Más",
-          "nombre_real": "YATEKOMO oriental GALLINA BLANCA 61g",
-          "marca": "GALLINA BLANCA",
-          "precio": 1.65,
-          "unidad": "kg",
-          "precio_unidad": 27.05,
-          "url": "https://www.supermasymasonline.com/yatekomo-oriental-gallina-blanca-61g/0019854.html"
-        },
-        {
-          "supermercado": "Más y Más",
           "nombre_real": "YATEKOMO de poll GALLINA BLANCA 60g",
           "marca": "GALLINA BLANCA",
           "precio": 1.65,
           "unidad": "kg",
           "precio_unidad": 27.5,
           "url": "https://www.supermasymasonline.com/yatekomo-de-poll-gallina-blanca-60g/0019855.html"
+        },
+        {
+          "supermercado": "Más y Más",
+          "nombre_real": "YATEKOMO oriental GALLINA BLANCA 61g",
+          "marca": "GALLINA BLANCA",
+          "precio": 1.65,
+          "unidad": "kg",
+          "precio_unidad": 27.05,
+          "url": "https://www.supermasymasonline.com/yatekomo-oriental-gallina-blanca-61g/0019854.html"
         },
         {
           "supermercado": "Más y Más",
@@ -38822,21 +38804,21 @@
         },
         {
           "supermercado": "Más y Más",
-          "nombre_real": "Pasta Elicoidali GAROFALO 500g",
-          "marca": "GAROFALO",
-          "precio": 1.79,
-          "unidad": "kg",
-          "precio_unidad": 3.58,
-          "url": "https://www.supermasymasonline.com/pasta-elicoidali-garofalo-500g/0019122.html"
-        },
-        {
-          "supermercado": "Más y Más",
           "nombre_real": "Pasta Fusilli GAROFALO 500g",
           "marca": "GAROFALO",
           "precio": 1.79,
           "unidad": "kg",
           "precio_unidad": 3.58,
           "url": "https://www.supermasymasonline.com/pasta-fusilli-garofalo-500g/0019121.html"
+        },
+        {
+          "supermercado": "Más y Más",
+          "nombre_real": "Pasta Elicoidali GAROFALO 500g",
+          "marca": "GAROFALO",
+          "precio": 1.79,
+          "unidad": "kg",
+          "precio_unidad": 3.58,
+          "url": "https://www.supermasymasonline.com/pasta-elicoidali-garofalo-500g/0019122.html"
         },
         {
           "supermercado": "Más y Más",
@@ -38966,21 +38948,21 @@
         },
         {
           "supermercado": "Más y Más",
-          "nombre_real": "Chía SOS Vidasania 200g",
-          "marca": "SOS",
-          "precio": 1.95,
-          "unidad": "kg",
-          "precio_unidad": 9.75,
-          "url": "https://www.supermasymasonline.com/chia-sos-vidasania-200g/0013605.html"
-        },
-        {
-          "supermercado": "Más y Más",
           "nombre_real": "Quinoa SOS Vidasania 250g",
           "marca": "SOS",
           "precio": 1.95,
           "unidad": "kg",
           "precio_unidad": 7.8,
           "url": "https://www.supermasymasonline.com/quinoa-sos-vidasania-250g/0013841.html"
+        },
+        {
+          "supermercado": "Más y Más",
+          "nombre_real": "Chía SOS Vidasania 200g",
+          "marca": "SOS",
+          "precio": 1.95,
+          "unidad": "kg",
+          "precio_unidad": 9.75,
+          "url": "https://www.supermasymasonline.com/chia-sos-vidasania-200g/0013605.html"
         },
         {
           "supermercado": "Más y Más",
@@ -39020,12 +39002,12 @@
         },
         {
           "supermercado": "Más y Más",
-          "nombre_real": "Ramen de ternera MAGGI 90g",
+          "nombre_real": "Fusian Teriyaki MAGGI 130g",
           "marca": "MAGGI",
           "precio": 1.99,
           "unidad": "kg",
-          "precio_unidad": 22.11,
-          "url": "https://www.supermasymasonline.com/ramen-de-ternera-maggi-90g/0018920.html"
+          "precio_unidad": 15.31,
+          "url": "https://www.supermasymasonline.com/fusian-teriyaki-maggi-130g/0019882.html"
         },
         {
           "supermercado": "Más y Más",
@@ -39038,12 +39020,12 @@
         },
         {
           "supermercado": "Más y Más",
-          "nombre_real": "Fusian Teriyaki MAGGI 130g",
+          "nombre_real": "Ramen de ternera MAGGI 90g",
           "marca": "MAGGI",
           "precio": 1.99,
           "unidad": "kg",
-          "precio_unidad": 15.31,
-          "url": "https://www.supermasymasonline.com/fusian-teriyaki-maggi-130g/0019882.html"
+          "precio_unidad": 22.11,
+          "url": "https://www.supermasymasonline.com/ramen-de-ternera-maggi-90g/0018920.html"
         },
         {
           "supermercado": "Más y Más",
@@ -39119,15 +39101,6 @@
         },
         {
           "supermercado": "Más y Más",
-          "nombre_real": "Tortitas con coco INÉS ROSALES 120g",
-          "marca": "INÉS ROSALES",
-          "precio": 1.99,
-          "unidad": "kg",
-          "precio_unidad": 16.58,
-          "url": "https://www.supermasymasonline.com/tortitas-con-coco-ines-rosales-120g/0022537.html"
-        },
-        {
-          "supermercado": "Más y Más",
           "nombre_real": "Arroz Integral SOS 1kg",
           "marca": "SOS",
           "precio": 2.09,
@@ -39137,21 +39110,21 @@
         },
         {
           "supermercado": "Más y Más",
-          "nombre_real": "Lenteja Castellana MARAGATO 1kg",
-          "marca": "MARAGATO",
-          "precio": 2.1,
-          "unidad": "kg",
-          "precio_unidad": 2.1,
-          "url": "https://www.supermasymasonline.com/lenteja-castellana-maragato-1kg/0013503.html"
-        },
-        {
-          "supermercado": "Más y Más",
           "nombre_real": "Arroz Basmati ALTEZA, kg",
           "marca": "ALTEZA",
           "precio": 2.1,
           "unidad": "",
           "precio_unidad": null,
           "url": "https://www.supermasymasonline.com/arroz-basmati-alteza--kg/0013613.html"
+        },
+        {
+          "supermercado": "Más y Más",
+          "nombre_real": "Lenteja Castellana MARAGATO 1kg",
+          "marca": "MARAGATO",
+          "precio": 2.1,
+          "unidad": "kg",
+          "precio_unidad": 2.1,
+          "url": "https://www.supermasymasonline.com/lenteja-castellana-maragato-1kg/0013503.html"
         },
         {
           "supermercado": "Más y Más",
@@ -39578,21 +39551,21 @@
         },
         {
           "supermercado": "Más y Más",
-          "nombre_real": "Ensalada pasta y rucula FLORETTE 320g",
-          "marca": "FLORETTE",
-          "precio": 3.56,
-          "unidad": "kg",
-          "precio_unidad": 11.12,
-          "url": "https://www.supermasymasonline.com/ensalada-pasta-y-rucula-florette-320g/0049962.html"
-        },
-        {
-          "supermercado": "Más y Más",
           "nombre_real": "Ensalada de pasta y atún FLORETTE 215g",
           "marca": "FLORETTE",
           "precio": 3.56,
           "unidad": "kg",
           "precio_unidad": 16.56,
           "url": "https://www.supermasymasonline.com/ensalada-de-pasta-y-atun-florette-215g/0049964.html"
+        },
+        {
+          "supermercado": "Más y Más",
+          "nombre_real": "Ensalada pasta y rucula FLORETTE 320g",
+          "marca": "FLORETTE",
+          "precio": 3.56,
+          "unidad": "kg",
+          "precio_unidad": 11.12,
+          "url": "https://www.supermasymasonline.com/ensalada-pasta-y-rucula-florette-320g/0049962.html"
         },
         {
           "supermercado": "Más y Más",
@@ -39704,21 +39677,21 @@
         },
         {
           "supermercado": "Más y Más",
-          "nombre_real": "Arroz Bomba LA FALLERA 1kg",
-          "marca": "LA FALLERA",
-          "precio": 3.99,
-          "unidad": "kg",
-          "precio_unidad": 3.99,
-          "url": "https://www.supermasymasonline.com/arroz-bomba-la-fallera-1kg/0013717.html"
-        },
-        {
-          "supermercado": "Más y Más",
           "nombre_real": "Garbanzo ecologico cocido PEDRO   LUIS 660g",
           "marca": "PEDRO   LUIS",
           "precio": 3.99,
           "unidad": "kg",
           "precio_unidad": 6.05,
           "url": "https://www.supermasymasonline.com/garbanzo-ecologico-cocido-pedro-luis-660g/0012520.html"
+        },
+        {
+          "supermercado": "Más y Más",
+          "nombre_real": "Arroz Bomba LA FALLERA 1kg",
+          "marca": "LA FALLERA",
+          "precio": 3.99,
+          "unidad": "kg",
+          "precio_unidad": 3.99,
+          "url": "https://www.supermasymasonline.com/arroz-bomba-la-fallera-1kg/0013717.html"
         },
         {
           "supermercado": "Más y Más",
@@ -40303,12 +40276,12 @@
         },
         {
           "supermercado": "Más y Más",
-          "nombre_real": "Desodorante BYLY sensitive Roll-on 50ml",
-          "marca": "BYLY",
+          "nombre_real": "Desodorante sparkling day WOMAN NIKE 200ml",
+          "marca": "WOMAN",
           "precio": 1.99,
           "unidad": "L",
-          "precio_unidad": 39.8,
-          "url": "https://www.supermasymasonline.com/desodorante-byly-sensitive-roll-on-50ml/0077555.html"
+          "precio_unidad": 9.95,
+          "url": "https://www.supermasymasonline.com/desodorante-sparkling-day-woman-nike-200ml/0077554.html"
         },
         {
           "supermercado": "Más y Más",
@@ -40321,12 +40294,12 @@
         },
         {
           "supermercado": "Más y Más",
-          "nombre_real": "Desodorante sparkling day WOMAN NIKE 200ml",
-          "marca": "WOMAN",
+          "nombre_real": "Desodorante BYLY sensitive Roll-on 50ml",
+          "marca": "BYLY",
           "precio": 1.99,
           "unidad": "L",
-          "precio_unidad": 9.95,
-          "url": "https://www.supermasymasonline.com/desodorante-sparkling-day-woman-nike-200ml/0077554.html"
+          "precio_unidad": 39.8,
+          "url": "https://www.supermasymasonline.com/desodorante-byly-sensitive-roll-on-50ml/0077555.html"
         },
         {
           "supermercado": "Más y Más",
@@ -41928,21 +41901,21 @@
         },
         {
           "supermercado": "Más y Más",
-          "nombre_real": "Pañal sensitive DODOT Talla 1 58uds",
-          "marca": "DODOT",
-          "precio": 20.95,
-          "unidad": "ud",
-          "precio_unidad": 0.36,
-          "url": "https://www.supermasymasonline.com/pa%C3%B1al-sensitive-dodot-talla-1-58uds/0073891.html"
-        },
-        {
-          "supermercado": "Más y Más",
           "nombre_real": "Pañal sensitive t.2 DODOT 58 ud.",
           "marca": "DODOT",
           "precio": 20.95,
           "unidad": "ud",
           "precio_unidad": 0.36,
           "url": "https://www.supermasymasonline.com/pa%C3%B1al-sensitive-t.2-dodot-58-ud./0073882.html"
+        },
+        {
+          "supermercado": "Más y Más",
+          "nombre_real": "Pañal sensitive DODOT Talla 1 58uds",
+          "marca": "DODOT",
+          "precio": 20.95,
+          "unidad": "ud",
+          "precio_unidad": 0.36,
+          "url": "https://www.supermasymasonline.com/pa%C3%B1al-sensitive-dodot-talla-1-58uds/0073891.html"
         },
         {
           "supermercado": "Mercadona",
