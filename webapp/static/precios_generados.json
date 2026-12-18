@@ -1,5 +1,5 @@
 {
-  "generado_en": "2026-12-18T12:06:35+00:00",
+  "generado_en": "2026-12-18T17:35:22+00:00",
   "cp": "33012",
   "resultados": [
     {
@@ -4404,21 +4404,21 @@
         },
         {
           "supermercado": "Hipercor",
-          "nombre_real": "queso curado de oveja ahumado elaborado con leche cruda DOP Idiazábal peso aproximado pieza 3,5 kg - Belai",
-          "marca": "belai",
-          "precio": 26.9,
-          "unidad": "kg",
-          "precio_unidad": 7.69,
-          "url": "https://www.hipercor.es/supermercado/B001018325600833-belai-queso-curado-de-oveja-ahumado-elaborado-con-leche-cruda-dop-idiazabal-peso-aproximado-pieza-35-kg/"
-        },
-        {
-          "supermercado": "Hipercor",
           "nombre_real": "queso curado de oveja con trufa elaborado con leche pasteurizada peso aproximado pieza 3,4 kg - Vega Sotuelamos",
           "marca": "vega sotuelamos",
           "precio": 26.9,
           "unidad": "kg",
           "precio_unidad": 7.91,
           "url": "https://www.hipercor.es/supermercado/B001018322600729-vega-sotuelamos-queso-curado-de-oveja-con-trufa-elaborado-con-leche-pasteurizada-peso-aproximado-pieza-34-kg/"
+        },
+        {
+          "supermercado": "Hipercor",
+          "nombre_real": "queso curado de oveja ahumado elaborado con leche cruda DOP Idiazábal peso aproximado pieza 3,5 kg - Belai",
+          "marca": "belai",
+          "precio": 26.9,
+          "unidad": "kg",
+          "precio_unidad": 7.69,
+          "url": "https://www.hipercor.es/supermercado/B001018325600833-belai-queso-curado-de-oveja-ahumado-elaborado-con-leche-cruda-dop-idiazabal-peso-aproximado-pieza-35-kg/"
         },
         {
           "supermercado": "Más y Más",
@@ -9939,15 +9939,6 @@
           "unidad": "kg",
           "precio_unidad": 0.72,
           "url": "https://www.supermasymasonline.com/sal-marina-del-atlantico-especial-para-hornear-alteza-2kg/0015043.html"
-        },
-        {
-          "supermercado": "Hipercor",
-          "nombre_real": "salsa ligera sin gluten sin lactosa frasco 210 ml - Ligeresa",
-          "marca": "ligeresa",
-          "precio": 1.55,
-          "unidad": "L",
-          "precio_unidad": 7.24,
-          "url": "https://www.hipercor.es/supermercado/B001018014301966-ligeresa-salsa-ligera-sin-gluten-sin-lactosa-frasco-210-ml/"
         },
         {
           "supermercado": "Mercadona",
@@ -17533,12 +17524,12 @@
         },
         {
           "supermercado": "Hipercor",
-          "nombre_real": "guisantes finos bolsa 440 g - Findus",
+          "nombre_real": "guisantes finos bolsa 400 g - Findus",
           "marca": "findus",
           "precio": 2.89,
           "unidad": "kg",
           "precio_unidad": 7.23,
-          "url": "https://www.hipercor.es/supermercado/B001018916700232-findus-guisantes-finos-bolsa-440-g/"
+          "url": "https://www.hipercor.es/supermercado/B001018916700232-findus-guisantes-finos-bolsa-400-g/"
         },
         {
           "supermercado": "Alimerka",
@@ -20437,15 +20428,6 @@
           "url": "https://www.supermasymasonline.com/pimiento-baigorri-najerano-350g/0004660.html"
         },
         {
-          "supermercado": "Hipercor",
-          "nombre_real": "pimientos del piquillo enteros frasco 225 g neto escurrido - Carretilla",
-          "marca": "carretilla",
-          "precio": 3.35,
-          "unidad": "kg",
-          "precio_unidad": 14.89,
-          "url": "https://www.hipercor.es/supermercado/B001018026100737-carretilla-pimientos-del-piquillo-enteros-frasco-225-g-neto-escurrido/"
-        },
-        {
           "supermercado": "Alimerka",
           "nombre_real": "PIMIENTOS ASADOS PICANTES 255 G.",
           "marca": "IBSA",
@@ -22895,7 +22877,7 @@
         },
         {
           "supermercado": "Mercadona",
-          "nombre_real": "Muesli Crunchy Hacendado sin azúcares añadidos",
+          "nombre_real": "Muesli Crunchy Hacendado 0% azúcares añadidos",
           "marca": "",
           "precio": 1.9,
           "unidad": "kg",
@@ -33215,6 +33197,15 @@
         },
         {
           "supermercado": "Hipercor",
+          "nombre_real": "servilletas decorativas Flor de Navidad 33 x 33 cm paquete 20 unidades - Gabbiano",
+          "marca": "gabbiano",
+          "precio": 2.8,
+          "unidad": "ud",
+          "precio_unidad": 0.14,
+          "url": "https://www.hipercor.es/supermercado/B001028022309844-gabbiano-servilletas-decorativas-flor-de-navidad-33-x-33-cm-paquete-20-unidades/"
+        },
+        {
+          "supermercado": "Hipercor",
           "nombre_real": "servilletas decoradas Frozen 2 capas 33x33 paquete 20 unidades - Procos",
           "marca": "procos",
           "precio": 2.95,
@@ -34329,6 +34320,15 @@
           "unidad": "",
           "precio_unidad": null,
           "url": "https://www.supermasymasonline.com/suavizante-concentrado-frescor-a-flores-silvestres-lenor-50-lavados/0068808.html"
+        },
+        {
+          "supermercado": "Hipercor",
+          "nombre_real": "suavizante de origen natural Flor de Naranjo y Hojas Cítricas botella 45 dosis - Botanical Origin",
+          "marca": "botanical origin",
+          "precio": 6.0,
+          "unidad": "Dosis",
+          "precio_unidad": 0.13,
+          "url": "https://www.hipercor.es/supermercado/B001028012203668-botanical-origin-suavizante-de-origen-natural-flor-de-naranjo-y-hojas-citricas-botella-45-dosis/"
         },
         {
           "supermercado": "Hipercor",
@@ -41050,15 +41050,6 @@
         },
         {
           "supermercado": "Hipercor",
-          "nombre_real": "desodorante Active Control 6 en 1 72h spray 200 ml - Sanex Men",
-          "marca": "sanex men",
-          "precio": 3.45,
-          "unidad": "100 ml.",
-          "precio_unidad": 1.73,
-          "url": "https://www.hipercor.es/supermercado/B001055754803439-sanex-men-desodorante-active-control-6-en-1-72h-spray-200-ml/"
-        },
-        {
-          "supermercado": "Hipercor",
           "nombre_real": "desodorante roll-on Advanced Care original antitranspirante 72 h envase 50 ml 0% alcohol - Dove",
           "marca": "dove",
           "precio": 3.55,
@@ -41245,15 +41236,6 @@
           "unidad": "L",
           "precio_unidad": 66.53,
           "url": "https://www.supermasymasonline.com/desodorante-crema-all-over-body-fresh-citrus-rexona-75ml/0077498.html"
-        },
-        {
-          "supermercado": "Alimerka",
-          "nombre_real": "DESODORANTE ZONA BAJA PERA Y MADERA 100 ML.",
-          "marca": "AXE",
-          "precio": 5.35,
-          "unidad": "L",
-          "precio_unidad": 53.5,
-          "url": "https://www.alimerkaonline.es/10031076.html"
         },
         {
           "supermercado": "Más y Más",
