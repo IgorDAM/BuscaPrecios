@@ -1,5 +1,5 @@
 {
-  "generado_en": "2026-12-19T21:00:01+00:00",
+  "generado_en": "2026-12-20T03:38:33+00:00",
   "cp": "33012",
   "resultados": [
     {
@@ -2872,6 +2872,15 @@
         },
         {
           "supermercado": "Hipercor",
+          "nombre_real": "yogur natural elaborado con leche de vaca de pastoreo envase 500 g - El Corte Ingles Selection",
+          "marca": "el corte ingles selection",
+          "precio": 2.15,
+          "unidad": "kg",
+          "precio_unidad": 4.3,
+          "url": "https://www.hipercor.es/supermercado/B001018820102350-el-corte-ingles-selection-yogur-natural-elaborado-con-leche-de-vaca-de-pastoreo-envase-500-g/"
+        },
+        {
+          "supermercado": "Hipercor",
           "nombre_real": "yogur natural artesano cremoso con leche de vacas de pasto envase 500 g - Pastoret",
           "marca": "pastoret",
           "precio": 2.49,
@@ -3390,21 +3399,21 @@
         },
         {
           "supermercado": "Alimerka",
-          "nombre_real": "YOGUR GRIEGO SABOR LIMA LIMÓN 110 G. PACK 4",
-          "marca": "OIKOS",
-          "precio": 2.5,
-          "unidad": "kg",
-          "precio_unidad": 5.68,
-          "url": "https://www.alimerkaonline.es/10017354.html"
-        },
-        {
-          "supermercado": "Alimerka",
           "nombre_real": "YOGUR GRIEGO DE STRACCIATELLA 110 G. PACK 4",
           "marca": "OIKOS",
           "precio": 2.5,
           "unidad": "kg",
           "precio_unidad": 5.68,
           "url": "https://www.alimerkaonline.es/10017352.html"
+        },
+        {
+          "supermercado": "Alimerka",
+          "nombre_real": "YOGUR GRIEGO SABOR LIMA LIMÓN 110 G. PACK 4",
+          "marca": "OIKOS",
+          "precio": 2.5,
+          "unidad": "kg",
+          "precio_unidad": 5.68,
+          "url": "https://www.alimerkaonline.es/10017354.html"
         },
         {
           "supermercado": "Hipercor",
@@ -4597,6 +4606,15 @@
           "url": ""
         },
         {
+          "supermercado": "Alimerka",
+          "nombre_real": "MANTEQUILLA CON SAL 250 G.",
+          "marca": "COVAP",
+          "precio": 2.85,
+          "unidad": "kg",
+          "precio_unidad": 11.4,
+          "url": "https://www.alimerkaonline.es/10028749.html"
+        },
+        {
           "supermercado": "Más y Más",
           "nombre_real": "Mantequilla ligera Fácil de Untar ARIAS 235g",
           "marca": "ARIAS",
@@ -5032,15 +5050,6 @@
           "unidad": "Docena",
           "precio_unidad": 5.0,
           "url": "https://www.hipercor.es/supermercado/B001018839900208-el-corte-ingles-huevos-camperos-categoria-a-clase-m-l-estuche-6-unidades/"
-        },
-        {
-          "supermercado": "Alimerka",
-          "nombre_real": "HUEVOS CAMPEROS COCIDOS TALLA M 6 UDs.",
-          "marca": "CAMPOMAYOR",
-          "precio": 2.59,
-          "unidad": "docena",
-          "precio_unidad": 5.18,
-          "url": "https://www.alimerkaonline.es/10031255.html"
         },
         {
           "supermercado": "Hipercor",
@@ -5784,15 +5793,6 @@
           "unidad": "kg",
           "precio_unidad": 8.97,
           "url": "https://www.alimerkaonline.es/10006023.html"
-        },
-        {
-          "supermercado": "Alimerka",
-          "nombre_real": "PAN DE MOLDE 8 CEREALES 100% INTEGRAL 650 G.",
-          "marca": "BIMBO",
-          "precio": 2.69,
-          "unidad": "kg",
-          "precio_unidad": 4.14,
-          "url": "https://www.alimerkaonline.es/760029.html"
         },
         {
           "supermercado": "Mercadona",
@@ -6878,21 +6878,21 @@
         },
         {
           "supermercado": "Alimerka",
-          "nombre_real": "ARROZ INTEGRAL 125 G. PACK 2",
-          "marca": "BRILLANTE",
-          "precio": 1.2,
-          "unidad": "kg",
-          "precio_unidad": 4.8,
-          "url": "https://www.alimerkaonline.es/10011385.html"
-        },
-        {
-          "supermercado": "Alimerka",
           "nombre_real": "ARROZ LARGO 1 KILO",
           "marca": "ALIMERKA",
           "precio": 1.2,
           "unidad": "kg",
           "precio_unidad": 1.2,
           "url": "https://www.alimerkaonline.es/8000191.html"
+        },
+        {
+          "supermercado": "Alimerka",
+          "nombre_real": "ARROZ INTEGRAL 125 G. PACK 2",
+          "marca": "BRILLANTE",
+          "precio": 1.2,
+          "unidad": "kg",
+          "precio_unidad": 4.8,
+          "url": "https://www.alimerkaonline.es/10011385.html"
         },
         {
           "supermercado": "Más y Más",
@@ -7309,15 +7309,6 @@
           "url": "https://www.alimerkaonline.es/10009297.html"
         },
         {
-          "supermercado": "Alimerka",
-          "nombre_real": "ARROZ INFLADO CHOCOLATEADO 500 G.",
-          "marca": "ALIMERKA",
-          "precio": 2.1,
-          "unidad": "kg",
-          "precio_unidad": 4.2,
-          "url": "https://www.alimerkaonline.es/10007379.html"
-        },
-        {
           "supermercado": "Más y Más",
           "nombre_real": "Arroz Basmati ALTEZA, kg",
           "marca": "ALTEZA",
@@ -7406,6 +7397,15 @@
           "unidad": "kg",
           "precio_unidad": 5.88,
           "url": "https://www.hipercor.es/supermercado/B001018005500469-brillante-arroz-redondo-tradicional-cocido-formato-xl-pack-2-envases-200-g/"
+        },
+        {
+          "supermercado": "Alimerka",
+          "nombre_real": "ARROZ 3 DELICIAS 1 KG.",
+          "marca": "ALIMERKA",
+          "precio": 2.43,
+          "unidad": "kg",
+          "precio_unidad": 2.43,
+          "url": "https://www.alimerkaonline.es/10030461.html"
         },
         {
           "supermercado": "Mercadona",
@@ -8314,15 +8314,6 @@
           "url": "https://www.hipercor.es/supermercado/B001018043502030-el-corte-ingles-tomate-frito-sin-gluten-y-sin-azucares-anadidos-frasco-560-g-neto-escurrido/"
         },
         {
-          "supermercado": "Alimerka",
-          "nombre_real": "TOMATE FRITO 390 G. PACK 3",
-          "marca": "GARBAYO",
-          "precio": 1.19,
-          "unidad": "kg",
-          "precio_unidad": 3.05,
-          "url": "https://www.alimerkaonline.es/10027463.html"
-        },
-        {
           "supermercado": "Mercadona",
           "nombre_real": "Tomate frito estilo casero Hacendado",
           "marca": "",
@@ -8510,6 +8501,15 @@
           "unidad": "kg",
           "precio_unidad": 3.13,
           "url": "https://www.hipercor.es/supermercado/B001018043501180-orlando-tomate-frito-sin-gluten-pack-3-envase-212-g/"
+        },
+        {
+          "supermercado": "Alimerka",
+          "nombre_real": "TOMATE FRITO 212 G. PACK 3",
+          "marca": "ORLANDO",
+          "precio": 1.99,
+          "unidad": "kg",
+          "precio_unidad": 3.16,
+          "url": "https://www.alimerkaonline.es/725084.html"
         },
         {
           "supermercado": "Más y Más",
@@ -9914,6 +9914,15 @@
           "url": "https://www.hipercor.es/supermercado/B001018046400232-sal-costa-sal-marina-clasica-paquete-1-kg/"
         },
         {
+          "supermercado": "Alimerka",
+          "nombre_real": "SAL PARA LAVAVAJILLAS 2 KILOS",
+          "marca": "ALIMERKA",
+          "precio": 0.95,
+          "unidad": "kg",
+          "precio_unidad": 0.48,
+          "url": "https://www.alimerkaonline.es/8000553.html"
+        },
+        {
           "supermercado": "Mercadona",
           "nombre_real": "Sal lavavajillas Bosque Verde en grano",
           "marca": "",
@@ -10313,6 +10322,15 @@
           "unidad": "kg",
           "precio_unidad": 1.99,
           "url": "https://www.alimerkaonline.es/10005426.html"
+        },
+        {
+          "supermercado": "Alimerka",
+          "nombre_real": "AZÚCAR GLACÉ 500 G.",
+          "marca": "ACOR",
+          "precio": 1.99,
+          "unidad": "kg",
+          "precio_unidad": 3.98,
+          "url": "https://www.alimerkaonline.es/10006248.html"
         },
         {
           "supermercado": "Más y Más",
@@ -11109,15 +11127,6 @@
           "url": "https://www.alimerkaonline.es/711140.html"
         },
         {
-          "supermercado": "Alimerka",
-          "nombre_real": "ATÚN EN ESCABECHE 156 G.",
-          "marca": "CALVO",
-          "precio": 2.99,
-          "unidad": "kg",
-          "precio_unidad": 19.17,
-          "url": "https://www.alimerkaonline.es/711081.html"
-        },
-        {
           "supermercado": "Mercadona",
           "nombre_real": "Bonito del norte en aceite de oliva Hacendado",
           "marca": "",
@@ -11395,6 +11404,15 @@
           "unidad": "kg",
           "precio_unidad": 31.15,
           "url": "https://www.alimerkaonline.es/10010210.html"
+        },
+        {
+          "supermercado": "Alimerka",
+          "nombre_real": "BONITO DEL NORTE EN ACEITE DE OLIVA 650 G.",
+          "marca": "TUNAPESCA",
+          "precio": 9.99,
+          "unidad": "kg",
+          "precio_unidad": 15.37,
+          "url": "https://www.alimerkaonline.es/10028978.html"
         },
         {
           "supermercado": "Hipercor",
@@ -14012,15 +14030,6 @@
         },
         {
           "supermercado": "Hipercor",
-          "nombre_real": "chorizo de León picante en lonchas sin gluten envase 100 g - Cecinas Pablo",
-          "marca": "cecinas pablo",
-          "precio": 2.89,
-          "unidad": "kg",
-          "precio_unidad": 28.9,
-          "url": "https://www.hipercor.es/supermercado/B001018386700647-cecinas-pablo-chorizo-de-leon-picante-en-lonchas-sin-gluten-envase-100-g/"
-        },
-        {
-          "supermercado": "Hipercor",
           "nombre_real": "chorizo asturiano extra ahumado sin gluten sin lactosa envase 250 g - La Braña",
           "marca": "la braña",
           "precio": 2.95,
@@ -14147,6 +14156,15 @@
         },
         {
           "supermercado": "Hipercor",
+          "nombre_real": "chorizo dulce 100% natural sin gluten sin lactosa pieza 250 g - Palacios",
+          "marca": "palacios",
+          "precio": 3.75,
+          "unidad": "kg",
+          "precio_unidad": 15.0,
+          "url": "https://www.hipercor.es/supermercado/B001018386800041-palacios-chorizo-dulce-100-natural-sin-gluten-sin-lactosa-pieza-250-g/"
+        },
+        {
+          "supermercado": "Hipercor",
           "nombre_real": "chorizo criollo cocido sin gluten sin lactosa envase 300 g - Vallina",
           "marca": "vallina",
           "precio": 3.95,
@@ -14180,15 +14198,6 @@
           "unidad": "kg",
           "precio_unidad": 12.0,
           "url": ""
-        },
-        {
-          "supermercado": "Alimerka",
-          "nombre_real": "CHORIZO DE JABALÍ 200 G.",
-          "marca": "CASONA LA LLORAZA",
-          "precio": 4.25,
-          "unidad": "kg",
-          "precio_unidad": 21.25,
-          "url": "https://www.alimerkaonline.es/10031693.html"
         },
         {
           "supermercado": "Más y Más",
@@ -14549,6 +14558,15 @@
           "unidad": "kg",
           "precio_unidad": 22.95,
           "url": "https://www.alimerkaonline.es/10009388.html"
+        },
+        {
+          "supermercado": "Alimerka",
+          "nombre_real": "CHORIZO NATURAL MAGNO EL KILO",
+          "marca": "ALEJANDRO",
+          "precio": 23.95,
+          "unidad": "kg",
+          "precio_unidad": 23.95,
+          "url": "https://www.alimerkaonline.es/10009389.html"
         },
         {
           "supermercado": "Alimerka",
@@ -15636,15 +15654,6 @@
           "url": ""
         },
         {
-          "supermercado": "Alimerka",
-          "nombre_real": "LANGOSTINO PELADO COCIDO 160 G.",
-          "marca": "DELFÍN",
-          "precio": 4.65,
-          "unidad": "kg",
-          "precio_unidad": 29.06,
-          "url": "https://www.alimerkaonline.es/10021084.html"
-        },
-        {
           "supermercado": "Más y Más",
           "nombre_real": "Surimi en barrita KRISSIA 300g",
           "marca": "KRISSIA",
@@ -16716,6 +16725,15 @@
           "url": "https://www.supermasymasonline.com/pulpo-cocido-mitad-nuchar-400g/0040462.html"
         },
         {
+          "supermercado": "Alimerka",
+          "nombre_real": "GAMBON SALVAJE CRUDO XL, 16/25 PIEZAS 2 KILOS",
+          "marca": "PESCANOVA",
+          "precio": 19.5,
+          "unidad": "kg",
+          "precio_unidad": 9.75,
+          "url": "https://www.alimerkaonline.es/10007775.html"
+        },
+        {
           "supermercado": "Más y Más",
           "nombre_real": "Gambón congelado l2 caja PESCANOVA 2kg",
           "marca": "PESCANOVA",
@@ -17015,15 +17033,6 @@
         },
         {
           "supermercado": "Alimerka",
-          "nombre_real": "PATATAS BRAVAS 600 G.",
-          "marca": "IFA ELIGES",
-          "precio": 1.29,
-          "unidad": "kg",
-          "precio_unidad": 2.15,
-          "url": "https://www.alimerkaonline.es/10007519.html"
-        },
-        {
-          "supermercado": "Alimerka",
           "nombre_real": "PATATAS GAJO RÚSTICA 600 G.",
           "marca": "IFA ELIGES",
           "precio": 1.3,
@@ -17039,6 +17048,15 @@
           "unidad": "kg",
           "precio_unidad": 1.35,
           "url": "https://www.alimerkaonline.es/8000219.html"
+        },
+        {
+          "supermercado": "Alimerka",
+          "nombre_real": "PATATAS CHEF GOURMET 500 G.",
+          "marca": "McCAIN",
+          "precio": 1.5,
+          "unidad": "kg",
+          "precio_unidad": 3.0,
+          "url": "https://www.alimerkaonline.es/10016346.html"
         },
         {
           "supermercado": "Hipercor",
@@ -18059,6 +18077,15 @@
           "url": "https://www.supermasymasonline.com/patatas-fritas-congeladas-corte-tradicional-artiq-1kg/0045219.html"
         },
         {
+          "supermercado": "Alimerka",
+          "nombre_real": "PATATAS FRITAS TRADICIONALES 300 G.",
+          "marca": "ALIMERKA",
+          "precio": 1.89,
+          "unidad": "kg",
+          "precio_unidad": 6.3,
+          "url": "https://www.alimerkaonline.es/10009690.html"
+        },
+        {
           "supermercado": "Más y Más",
           "nombre_real": "Patatas fritas tradicionales en aceite de oliva DELEITUM 130g",
           "marca": "DELEITUM",
@@ -18149,6 +18176,15 @@
           "url": "https://www.hipercor.es/supermercado/B001018009200660-lays-patatas-fritas-al-punto-de-sal-bolsa-150-g/"
         },
         {
+          "supermercado": "Alimerka",
+          "nombre_real": "PATATAS FRITAS ORIGINALES 150 G.",
+          "marca": "RUFFLES",
+          "precio": 1.99,
+          "unidad": "kg",
+          "precio_unidad": 13.27,
+          "url": "https://www.alimerkaonline.es/10017824.html"
+        },
+        {
           "supermercado": "Más y Más",
           "nombre_real": "Patata cocida bolsa 500g",
           "marca": "",
@@ -18219,15 +18255,6 @@
           "unidad": "kg",
           "precio_unidad": 17.67,
           "url": "https://www.alimerkaonline.es/10032811.html"
-        },
-        {
-          "supermercado": "Alimerka",
-          "nombre_real": "PATATAS ORIGINALES 165 G.",
-          "marca": "PRINGLES",
-          "precio": 2.65,
-          "unidad": "kg",
-          "precio_unidad": 16.06,
-          "url": "https://www.alimerkaonline.es/10022572.html"
         },
         {
           "supermercado": "Alimerka",
@@ -18611,6 +18638,15 @@
           "unidad": "kg",
           "precio_unidad": 7.67,
           "url": "https://www.supermasymasonline.com/cebolla-frita-crujiente-alteza-150g/0004959.html"
+        },
+        {
+          "supermercado": "Alimerka",
+          "nombre_real": "CEBOLLA FRITA EN ACEITE DE OLIVA 400 G.",
+          "marca": "BUJANDA",
+          "precio": 1.29,
+          "unidad": "kg",
+          "precio_unidad": 3.23,
+          "url": "https://www.alimerkaonline.es/10026935.html"
         },
         {
           "supermercado": "Mercadona",
@@ -19343,15 +19379,6 @@
           "url": ""
         },
         {
-          "supermercado": "Alimerka",
-          "nombre_real": "TOMATE FRITO CASERO 340 GRS.",
-          "marca": "ALIMERKA",
-          "precio": 1.07,
-          "unidad": "kg",
-          "precio_unidad": 3.15,
-          "url": "https://www.alimerkaonline.es/8000720.html"
-        },
-        {
           "supermercado": "Mercadona",
           "nombre_real": "Tomate frito sin azúcares añadidos Hacendado",
           "marca": "",
@@ -19469,6 +19496,15 @@
           "url": "https://www.hipercor.es/supermercado/B001018043501800-el-corte-ingles-tomate-frito-sin-gluten-pack-3-envases-400-g/"
         },
         {
+          "supermercado": "Alimerka",
+          "nombre_real": "TOMATE FRITO 570 GRS.",
+          "marca": "HELIOS",
+          "precio": 1.39,
+          "unidad": "kg",
+          "precio_unidad": 2.44,
+          "url": "https://www.alimerkaonline.es/725015.html"
+        },
+        {
           "supermercado": "Mercadona",
           "nombre_real": "Tomate frito receta artesana Hacendado",
           "marca": "",
@@ -19485,15 +19521,6 @@
           "unidad": "kg",
           "precio_unidad": 2.22,
           "url": ""
-        },
-        {
-          "supermercado": "Alimerka",
-          "nombre_real": "TOMATE FRITO CON ACEITE DE OLIVA 210 G. PACK 3",
-          "marca": "ALIMERKA",
-          "precio": 1.4,
-          "unidad": "kg",
-          "precio_unidad": 6.67,
-          "url": "https://www.alimerkaonline.es/10019464.html"
         },
         {
           "supermercado": "Más y Más",
@@ -20410,15 +20437,6 @@
           "url": "https://www.hipercor.es/supermercado/B001018107400063-pimiento-verde-de-freir-al-peso-peso-aproximado-de-la-unidad-100-g/"
         },
         {
-          "supermercado": "Alimerka",
-          "nombre_real": "PIMIENTOS DEL PIQUILLO ENTEROS EXTRA 195 G.",
-          "marca": "BAIGORRI",
-          "precio": 2.99,
-          "unidad": "kg",
-          "precio_unidad": 15.33,
-          "url": "https://www.alimerkaonline.es/10029752.html"
-        },
-        {
           "supermercado": "Más y Más",
           "nombre_real": "Pimiento tricolor Rojo,amarillo,verde butti 500g",
           "marca": "",
@@ -20446,6 +20464,15 @@
           "url": "https://www.supermasymasonline.com/pimiento-baigorri-najerano-350g/0004660.html"
         },
         {
+          "supermercado": "Hipercor",
+          "nombre_real": "pimientos del piquillo enteros frasco 225 g neto escurrido - Carretilla",
+          "marca": "carretilla",
+          "precio": 3.35,
+          "unidad": "kg",
+          "precio_unidad": 14.89,
+          "url": "https://www.hipercor.es/supermercado/B001018026100737-carretilla-pimientos-del-piquillo-enteros-frasco-225-g-neto-escurrido/"
+        },
+        {
           "supermercado": "Alimerka",
           "nombre_real": "PIMIENTOS ASADOS PICANTES 255 G.",
           "marca": "IBSA",
@@ -20453,6 +20480,15 @@
           "unidad": "kg",
           "precio_unidad": 14.47,
           "url": "https://www.alimerkaonline.es/726065.html"
+        },
+        {
+          "supermercado": "Alimerka",
+          "nombre_real": "PIMIENTOS ASADOS 295 G.",
+          "marca": "IBSA",
+          "precio": 3.69,
+          "unidad": "kg",
+          "precio_unidad": 12.51,
+          "url": "https://www.alimerkaonline.es/10021295.html"
         },
         {
           "supermercado": "Más y Más",
@@ -21317,21 +21353,21 @@
         },
         {
           "supermercado": "Hipercor",
-          "nombre_real": "manzana Ambrosia bandeja 750 g peso aproximado - Ambrosia",
-          "marca": "ambrosia",
-          "precio": 3.59,
-          "unidad": "kg",
-          "precio_unidad": 4.79,
-          "url": "https://www.hipercor.es/supermercado/B001018112003274-ambrosia-manzana-ambrosia-bandeja-750-g-peso-aproximado/"
-        },
-        {
-          "supermercado": "Hipercor",
           "nombre_real": "manzana pink lady 4 unidades bandeja 800 g peso aproximado - Pink Lady",
           "marca": "pink lady",
           "precio": 3.67,
           "unidad": "kg",
           "precio_unidad": 4.59,
           "url": "https://www.hipercor.es/supermercado/B001018112003381-pink-lady-manzana-pink-lady-4-unidades-bandeja-800-g-peso-aproximado/"
+        },
+        {
+          "supermercado": "Hipercor",
+          "nombre_real": "manzana Ambrosia bandeja 750 g peso aproximado - Ambrosia",
+          "marca": "ambrosia",
+          "precio": 3.71,
+          "unidad": "kg",
+          "precio_unidad": 4.95,
+          "url": "https://www.hipercor.es/supermercado/B001018112003274-ambrosia-manzana-ambrosia-bandeja-750-g-peso-aproximado/"
         },
         {
           "supermercado": "Hipercor",
@@ -21493,21 +21529,21 @@
         },
         {
           "supermercado": "Alimerka",
+          "nombre_real": "POUCH PLATANO 100 G.",
+          "marca": "YOGOLINO",
+          "precio": 1.2,
+          "unidad": "kg",
+          "precio_unidad": 12.0,
+          "url": "https://www.alimerkaonline.es/10017179.html"
+        },
+        {
+          "supermercado": "Alimerka",
           "nombre_real": "POUCH PLATANO NARANJA 100 G.",
           "marca": "HERO",
           "precio": 1.25,
           "unidad": "kg",
           "precio_unidad": 12.5,
           "url": "https://www.alimerkaonline.es/10001622.html"
-        },
-        {
-          "supermercado": "Alimerka",
-          "nombre_real": "POUCH MERIENDA PLÁTANO Y FRESA 100 G.",
-          "marca": "HERO",
-          "precio": 1.25,
-          "unidad": "kg",
-          "precio_unidad": 12.5,
-          "url": "https://www.alimerkaonline.es/10003325.html"
         },
         {
           "supermercado": "Alimerka",
@@ -21520,21 +21556,21 @@
         },
         {
           "supermercado": "Alimerka",
+          "nombre_real": "POUCH MERIENDA PLÁTANO Y FRESA 100 G.",
+          "marca": "HERO",
+          "precio": 1.25,
+          "unidad": "kg",
+          "precio_unidad": 12.5,
+          "url": "https://www.alimerkaonline.es/10003325.html"
+        },
+        {
+          "supermercado": "Alimerka",
           "nombre_real": "POUCH 100% BIO DE FRESA Y PLÁTANO 100 G.",
           "marca": "SMILEAT",
           "precio": 1.3,
           "unidad": "kg",
           "precio_unidad": 13.0,
           "url": "https://www.alimerkaonline.es/10018175.html"
-        },
-        {
-          "supermercado": "Alimerka",
-          "nombre_real": "TARRITO DE MELOCOTÓN Y PLÁTANO 190 G.",
-          "marca": "HERO",
-          "precio": 1.35,
-          "unidad": "kg",
-          "precio_unidad": 5.74,
-          "url": "https://www.alimerkaonline.es/749027.html"
         },
         {
           "supermercado": "Alimerka",
@@ -21598,6 +21634,15 @@
           "unidad": "kg",
           "precio_unidad": 2.07,
           "url": "https://www.alimerkaonline.es/2209054.html"
+        },
+        {
+          "supermercado": "Alimerka",
+          "nombre_real": "YOGUR DE FRESA, LIMÓN Y PLÁTANO 125 G. PACK 8",
+          "marca": "CENTRAL LECHERA ASTURIANA",
+          "precio": 2.06,
+          "unidad": "kg",
+          "precio_unidad": 2.06,
+          "url": "https://www.alimerkaonline.es/227058.html"
         },
         {
           "supermercado": "Alimerka",
@@ -21949,15 +21994,6 @@
       "opciones": [
         {
           "supermercado": "Alimerka",
-          "nombre_real": "YOGUR DE FRESA 125 G. PACK 4",
-          "marca": "ALIMERKA",
-          "precio": 0.72,
-          "unidad": "kg",
-          "precio_unidad": 1.44,
-          "url": "https://www.alimerkaonline.es/8000289.html"
-        },
-        {
-          "supermercado": "Alimerka",
           "nombre_real": "REFRESCO DE FRESA 33 CL.",
           "marca": "SUNNY DELIGHT",
           "precio": 0.92,
@@ -22117,6 +22153,15 @@
           "unidad": "kg",
           "precio_unidad": 6.23,
           "url": "https://www.alimerkaonline.es/222150.html"
+        },
+        {
+          "supermercado": "Alimerka",
+          "nombre_real": "KÉFIR SABOR FRESA 100 G. PACK 6",
+          "marca": "NESTLÉ",
+          "precio": 3.1,
+          "unidad": "kg",
+          "precio_unidad": 5.17,
+          "url": "https://www.alimerkaonline.es/10027844.html"
         },
         {
           "supermercado": "Alimerka",
@@ -23308,15 +23353,6 @@
           "url": "https://www.hipercor.es/supermercado/B001020633601057-el-corte-ingles-cereales-de-desayuno-en-almohadillas-rellenas-de-leche-sin-gluten-estuche-500-g/"
         },
         {
-          "supermercado": "Alimerka",
-          "nombre_real": "MUESLI CRUJIENTE AL CACAO 0% AZÚCAR 300 G.",
-          "marca": "ESGIR",
-          "precio": 2.5,
-          "unidad": "kg",
-          "precio_unidad": 8.33,
-          "url": "https://www.alimerkaonline.es/10025086.html"
-        },
-        {
           "supermercado": "Mercadona",
           "nombre_real": "Muesli Hacendado con frutas",
           "marca": "",
@@ -23369,6 +23405,15 @@
           "unidad": "kg",
           "precio_unidad": 5.18,
           "url": ""
+        },
+        {
+          "supermercado": "Alimerka",
+          "nombre_real": "CORN FLAKES 500 G.",
+          "marca": "KELLOGG'S",
+          "precio": 2.99,
+          "unidad": "kg",
+          "precio_unidad": 5.98,
+          "url": "https://www.alimerkaonline.es/10003174.html"
         },
         {
           "supermercado": "Más y Más",
@@ -24040,6 +24085,15 @@
           "unidad": "kg",
           "precio_unidad": 1.69,
           "url": "https://www.alimerkaonline.es/10021707.html"
+        },
+        {
+          "supermercado": "Alimerka",
+          "nombre_real": "GALLETAS TOSTADAS 800 G.",
+          "marca": "ALIMERKA",
+          "precio": 1.35,
+          "unidad": "kg",
+          "precio_unidad": 1.69,
+          "url": "https://www.alimerkaonline.es/8000103.html"
         },
         {
           "supermercado": "Más y Más",
@@ -25434,21 +25488,21 @@
         },
         {
           "supermercado": "Alimerka",
-          "nombre_real": "CAFÉ MOLIDO INTENSO 250 G.",
-          "marca": "IFA ELIGES",
-          "precio": 2.5,
-          "unidad": "kg",
-          "precio_unidad": 10.0,
-          "url": "https://www.alimerkaonline.es/10021881.html"
-        },
-        {
-          "supermercado": "Alimerka",
           "nombre_real": "CAFÉ MOLIDO MEZCLA 250 G.",
           "marca": "ALIMERKA",
           "precio": 2.5,
           "unidad": "kg",
           "precio_unidad": 10.0,
           "url": "https://www.alimerkaonline.es/8000005.html"
+        },
+        {
+          "supermercado": "Alimerka",
+          "nombre_real": "CAFÉ MOLIDO INTENSO 250 G.",
+          "marca": "IFA ELIGES",
+          "precio": 2.5,
+          "unidad": "kg",
+          "precio_unidad": 10.0,
+          "url": "https://www.alimerkaonline.es/10021881.html"
         },
         {
           "supermercado": "Alimerka",
@@ -25730,6 +25784,15 @@
           "url": "https://www.supermasymasonline.com/cafe-molido-mezcla-bonka-250g/0007207.html"
         },
         {
+          "supermercado": "Alimerka",
+          "nombre_real": "CAFÉ MOLIDO NATURAL TIERRA MADRE 250 G.",
+          "marca": "OXFAM INTERMÓN",
+          "precio": 4.39,
+          "unidad": "kg",
+          "precio_unidad": 17.56,
+          "url": "https://www.alimerkaonline.es/10021902.html"
+        },
+        {
           "supermercado": "Mercadona",
           "nombre_real": "Café molido natural Hacendado",
           "marca": "",
@@ -25827,15 +25890,6 @@
           "unidad": "kg",
           "precio_unidad": 9.0,
           "url": ""
-        },
-        {
-          "supermercado": "Alimerka",
-          "nombre_real": "CAFÉ MOLIDO DESCAFEINADO 250 G.",
-          "marca": "BONKA",
-          "precio": 4.75,
-          "unidad": "kg",
-          "precio_unidad": 19.0,
-          "url": "https://www.alimerkaonline.es/21401.html"
         },
         {
           "supermercado": "Más y Más",
@@ -26222,21 +26276,21 @@
         },
         {
           "supermercado": "Alimerka",
-          "nombre_real": "CAFÉ BARISTA GRAN RESERVA 10 CÁPSULAS",
-          "marca": "OQUENDO",
-          "precio": 3.5,
-          "unidad": "ud",
-          "precio_unidad": 0.35,
-          "url": "https://www.alimerkaonline.es/10032084.html"
-        },
-        {
-          "supermercado": "Alimerka",
           "nombre_real": "CAFÉ COLOMBIA 20 CAPSULAS",
           "marca": "ALIMERKA",
           "precio": 3.75,
           "unidad": "ud",
           "precio_unidad": 0.19,
           "url": "https://www.alimerkaonline.es/10021081.html"
+        },
+        {
+          "supermercado": "Alimerka",
+          "nombre_real": "CAFÉ EXTRA INTENSO 20 CAPSULAS",
+          "marca": "ALIMERKA",
+          "precio": 3.75,
+          "unidad": "ud",
+          "precio_unidad": 0.19,
+          "url": "https://www.alimerkaonline.es/10021076.html"
         },
         {
           "supermercado": "Alimerka",
@@ -26255,15 +26309,6 @@
           "unidad": "ud",
           "precio_unidad": 0.19,
           "url": "https://www.alimerkaonline.es/10021079.html"
-        },
-        {
-          "supermercado": "Alimerka",
-          "nombre_real": "CAFÉ EXTRA INTENSO 20 CAPSULAS",
-          "marca": "ALIMERKA",
-          "precio": 3.75,
-          "unidad": "ud",
-          "precio_unidad": 0.19,
-          "url": "https://www.alimerkaonline.es/10021076.html"
         },
         {
           "supermercado": "Mercadona",
@@ -26399,6 +26444,15 @@
           "unidad": "ud",
           "precio_unidad": 0.25,
           "url": "https://www.alimerkaonline.es/758129.html"
+        },
+        {
+          "supermercado": "Alimerka",
+          "nombre_real": "CAFÉ CORTADO DOLCE GUSTO 16 CÁPSULAS",
+          "marca": "NESCAFÉ",
+          "precio": 3.95,
+          "unidad": "ud",
+          "precio_unidad": 0.25,
+          "url": "https://www.alimerkaonline.es/758132.html"
         },
         {
           "supermercado": "Hipercor",
@@ -27333,6 +27387,15 @@
           "url": "https://www.hipercor.es/supermercado/B001020666602782-pompadour-infusion-con-probioticos-y-manzanilla-envase-15-bolsitas/"
         },
         {
+          "supermercado": "Alimerka",
+          "nombre_real": "INFUSIÓN CON MELATONINA 15 UDS.",
+          "marca": "POMPADOUR",
+          "precio": 3.5,
+          "unidad": "ud",
+          "precio_unidad": 0.18,
+          "url": "https://www.alimerkaonline.es/10024386.html"
+        },
+        {
           "supermercado": "Más y Más",
           "nombre_real": "Infusión melatonina y pasiflora POMPADOUR 15uds",
           "marca": "POMPADOUR",
@@ -27408,6 +27471,15 @@
           "unidad": "L",
           "precio_unidad": 0.18,
           "url": ""
+        },
+        {
+          "supermercado": "Alimerka",
+          "nombre_real": "AGUA MINERAL 50 CL.",
+          "marca": "AQUA DEUS",
+          "precio": 0.27,
+          "unidad": "L",
+          "precio_unidad": 0.54,
+          "url": "https://www.alimerkaonline.es/10024222.html"
         },
         {
           "supermercado": "Mercadona",
@@ -27642,15 +27714,6 @@
           "unidad": "L",
           "precio_unidad": 0.43,
           "url": ""
-        },
-        {
-          "supermercado": "Alimerka",
-          "nombre_real": "AGUA MINERAL 1,5 LITROS",
-          "marca": "AQUAREL",
-          "precio": 0.64,
-          "unidad": "L",
-          "precio_unidad": 0.43,
-          "url": "https://www.alimerkaonline.es/10002188.html"
         },
         {
           "supermercado": "Hipercor",
@@ -29162,15 +29225,6 @@
           "url": ""
         },
         {
-          "supermercado": "Alimerka",
-          "nombre_real": "CERVEZA TOSTADA 0,0% 33 CL.",
-          "marca": "MOLEN BIER",
-          "precio": 0.48,
-          "unidad": "L",
-          "precio_unidad": 1.45,
-          "url": "https://www.alimerkaonline.es/10027342.html"
-        },
-        {
           "supermercado": "Más y Más",
           "nombre_real": "Cerveza EMDBRAU lata 50cl",
           "marca": "EMDBRAU",
@@ -29477,6 +29531,15 @@
           "url": ""
         },
         {
+          "supermercado": "Alimerka",
+          "nombre_real": "CERVEZA ESPECIAL 33 CL.",
+          "marca": "ALHAMBRA",
+          "precio": 0.86,
+          "unidad": "L",
+          "precio_unidad": 2.61,
+          "url": "https://www.alimerkaonline.es/780060.html"
+        },
+        {
           "supermercado": "Más y Más",
           "nombre_real": "Cerveza HEINEKEN 33cl",
           "marca": "HEINEKEN",
@@ -29592,15 +29655,6 @@
           "unidad": "L",
           "precio_unidad": 2.76,
           "url": ""
-        },
-        {
-          "supermercado": "Alimerka",
-          "nombre_real": "CERVEZA 5 ESTRELLAS 33 CL.",
-          "marca": "MAHOU",
-          "precio": 0.91,
-          "unidad": "L",
-          "precio_unidad": 2.76,
-          "url": "https://www.alimerkaonline.es/780037.html"
         },
         {
           "supermercado": "Más y Más",
@@ -30051,6 +30105,15 @@
           "unidad": "L",
           "precio_unidad": 1.61,
           "url": ""
+        },
+        {
+          "supermercado": "Alimerka",
+          "nombre_real": "CERVEZA MIXTA LIMÓN 25 CL. PACK 6",
+          "marca": "MAHOU",
+          "precio": 3.25,
+          "unidad": "L",
+          "precio_unidad": 2.17,
+          "url": "https://www.alimerkaonline.es/780057.html"
         },
         {
           "supermercado": "Más y Más",
@@ -33729,21 +33792,21 @@
         },
         {
           "supermercado": "Hipercor",
-          "nombre_real": "suavizante concentrado Talco botella 80 dosis - El Corte Ingles",
-          "marca": "el corte ingles",
-          "precio": 1.8,
-          "unidad": "Dosis",
-          "precio_unidad": 0.02,
-          "url": "https://www.hipercor.es/supermercado/B001028012205564-el-corte-ingles-suavizante-concentrado-talco-botella-80-dosis/"
-        },
-        {
-          "supermercado": "Hipercor",
           "nombre_real": "suavizante concentrado Colonia botella 80 dosis - El Corte Ingles",
           "marca": "el corte ingles",
           "precio": 1.8,
           "unidad": "Dosis",
           "precio_unidad": 0.02,
           "url": "https://www.hipercor.es/supermercado/B001028012205549-el-corte-ingles-suavizante-concentrado-colonia-botella-80-dosis/"
+        },
+        {
+          "supermercado": "Hipercor",
+          "nombre_real": "suavizante concentrado Talco botella 80 dosis - El Corte Ingles",
+          "marca": "el corte ingles",
+          "precio": 1.8,
+          "unidad": "Dosis",
+          "precio_unidad": 0.02,
+          "url": "https://www.hipercor.es/supermercado/B001028012205564-el-corte-ingles-suavizante-concentrado-talco-botella-80-dosis/"
         },
         {
           "supermercado": "Mercadona",
@@ -33927,6 +33990,15 @@
         },
         {
           "supermercado": "Alimerka",
+          "nombre_real": "SUAVIZANTE CONCENTRADO LIRIO 55 LAVADOS",
+          "marca": "VERNEL",
+          "precio": 2.49,
+          "unidad": "lavado",
+          "precio_unidad": 0.05,
+          "url": "https://www.alimerkaonline.es/10022618.html"
+        },
+        {
+          "supermercado": "Alimerka",
           "nombre_real": "SUAVIZANTE CONCENTRADO CIELO AZUL 55 LAVADOS",
           "marca": "VERNEL",
           "precio": 2.49,
@@ -33942,15 +34014,6 @@
           "unidad": "lavado",
           "precio_unidad": 0.05,
           "url": "https://www.alimerkaonline.es/10030133.html"
-        },
-        {
-          "supermercado": "Alimerka",
-          "nombre_real": "SUAVIZANTE CONCENTRADO LIRIO 55 LAVADOS",
-          "marca": "VERNEL",
-          "precio": 2.49,
-          "unidad": "lavado",
-          "precio_unidad": 0.05,
-          "url": "https://www.alimerkaonline.es/10022618.html"
         },
         {
           "supermercado": "Más y Más",
@@ -34910,15 +34973,6 @@
           "unidad": "",
           "precio_unidad": null,
           "url": "https://www.supermasymasonline.com/lavavajillas-original-limon-fairy-21-20-capsulas/0069445.html"
-        },
-        {
-          "supermercado": "Alimerka",
-          "nombre_real": "LAVAVAJILLAS PLATINUM PLUS ALL IN ONE 15 CÁPSULAS",
-          "marca": "FAIRY",
-          "precio": 9.99,
-          "unidad": "ud",
-          "precio_unidad": 0.62,
-          "url": "https://www.alimerkaonline.es/10022607.html"
         },
         {
           "supermercado": "Más y Más",
@@ -36202,21 +36256,21 @@
         },
         {
           "supermercado": "Alimerka",
-          "nombre_real": "GEL DE DUCHA CON ACEITE DE OLIVA 600 ML.",
-          "marca": "PALMOLIVE",
-          "precio": 2.75,
-          "unidad": "L",
-          "precio_unidad": 4.58,
-          "url": "https://www.alimerkaonline.es/10005694.html"
-        },
-        {
-          "supermercado": "Alimerka",
           "nombre_real": "GEL DE DUCHA HIDRATANTE 600 ML.",
           "marca": "PALMOLIVE",
           "precio": 2.75,
           "unidad": "L",
           "precio_unidad": 4.58,
           "url": "https://www.alimerkaonline.es/10005693.html"
+        },
+        {
+          "supermercado": "Alimerka",
+          "nombre_real": "GEL DE DUCHA CON ACEITE DE OLIVA 600 ML.",
+          "marca": "PALMOLIVE",
+          "precio": 2.75,
+          "unidad": "L",
+          "precio_unidad": 4.58,
+          "url": "https://www.alimerkaonline.es/10005694.html"
         },
         {
           "supermercado": "Alimerka",
@@ -36549,21 +36603,21 @@
         },
         {
           "supermercado": "Alimerka",
-          "nombre_real": "CHAMPÚ ANTI CASPA 400 ML.",
-          "marca": "IFA UNNIA",
-          "precio": 1.7,
-          "unidad": "L",
-          "precio_unidad": 4.25,
-          "url": "https://www.alimerkaonline.es/10004650.html"
-        },
-        {
-          "supermercado": "Alimerka",
           "nombre_real": "CHAMPÚ CABELLO INFANTIL 750 ML.",
           "marca": "IFA UNNIA",
           "precio": 1.7,
           "unidad": "L",
           "precio_unidad": 2.27,
           "url": "https://www.alimerkaonline.es/10004654.html"
+        },
+        {
+          "supermercado": "Alimerka",
+          "nombre_real": "CHAMPÚ ANTI CASPA 400 ML.",
+          "marca": "IFA UNNIA",
+          "precio": 1.7,
+          "unidad": "L",
+          "precio_unidad": 4.25,
+          "url": "https://www.alimerkaonline.es/10004650.html"
         },
         {
           "supermercado": "Mercadona",
@@ -37152,12 +37206,12 @@
         },
         {
           "supermercado": "Alimerka",
-          "nombre_real": "CHAMPÚ RIZOS DEFINIDOS 325 ML.",
+          "nombre_real": "CHAMPÚ CUIDADO CLÁSICO 325 ML.",
           "marca": "PANTENE",
           "precio": 3.95,
           "unidad": "L",
           "precio_unidad": 12.15,
-          "url": "https://www.alimerkaonline.es/10027169.html"
+          "url": "https://www.alimerkaonline.es/10027102.html"
         },
         {
           "supermercado": "Alimerka",
@@ -37170,12 +37224,12 @@
         },
         {
           "supermercado": "Alimerka",
-          "nombre_real": "CHAMPÚ CUIDADO CLÁSICO 325 ML.",
+          "nombre_real": "CHAMPÚ RIZOS DEFINIDOS 325 ML.",
           "marca": "PANTENE",
           "precio": 3.95,
           "unidad": "L",
           "precio_unidad": 12.15,
-          "url": "https://www.alimerkaonline.es/10027102.html"
+          "url": "https://www.alimerkaonline.es/10027169.html"
         },
         {
           "supermercado": "Alimerka",
@@ -40113,6 +40167,15 @@
           "url": ""
         },
         {
+          "supermercado": "Alimerka",
+          "nombre_real": "DESODORANTE INVISIBLE MUJER 200 ML.",
+          "marca": "IFA UNNIA",
+          "precio": 1.7,
+          "unidad": "L",
+          "precio_unidad": 8.5,
+          "url": "https://www.alimerkaonline.es/10022909.html"
+        },
+        {
           "supermercado": "Más y Más",
           "nombre_real": "Desodorante seda JULIETTE CROWE 200ml",
           "marca": "JULIETTE CROWE",
@@ -40446,15 +40509,6 @@
           "url": "https://www.alimerkaonline.es/10004529.html"
         },
         {
-          "supermercado": "Alimerka",
-          "nombre_real": "DESODORANTE NATU-NOR 50 ML.",
-          "marca": "SANEX",
-          "precio": 2.35,
-          "unidad": "L",
-          "precio_unidad": 47.0,
-          "url": "https://www.alimerkaonline.es/10004571.html"
-        },
-        {
           "supermercado": "Más y Más",
           "nombre_real": "Desodorante SANEX natur protec Roll-on 50ml",
           "marca": "SANEX",
@@ -40753,21 +40807,21 @@
         },
         {
           "supermercado": "Alimerka",
-          "nombre_real": "DESODORANTE COBALT 48 H. 200 ML.",
-          "marca": "REXONA",
-          "precio": 2.89,
-          "unidad": "L",
-          "precio_unidad": 14.45,
-          "url": "https://www.alimerkaonline.es/925041.html"
-        },
-        {
-          "supermercado": "Alimerka",
           "nombre_real": "DESODORANTE INVISIBLE ANTIMANCHAS 48 H. 200 ML.",
           "marca": "REXONA",
           "precio": 2.89,
           "unidad": "L",
           "precio_unidad": 14.45,
           "url": "https://www.alimerkaonline.es/925105.html"
+        },
+        {
+          "supermercado": "Alimerka",
+          "nombre_real": "DESODORANTE COBALT 48 H. 200 ML.",
+          "marca": "REXONA",
+          "precio": 2.89,
+          "unidad": "L",
+          "precio_unidad": 14.45,
+          "url": "https://www.alimerkaonline.es/925041.html"
         },
         {
           "supermercado": "Mercadona",
@@ -41469,21 +41523,21 @@
         },
         {
           "supermercado": "Alimerka",
-          "nombre_real": "PAÑALES DE NIÑO, 8 A 13 AÑOS 9 UDS.",
-          "marca": "DRYNITES",
-          "precio": 9.54,
-          "unidad": "ud",
-          "precio_unidad": 1.06,
-          "url": "https://www.alimerkaonline.es/10010066.html"
-        },
-        {
-          "supermercado": "Alimerka",
           "nombre_real": "PAÑALES DE NIÑA, 8 A 13 AÑOS 9 UDS.",
           "marca": "DRYNITES",
           "precio": 9.54,
           "unidad": "ud",
           "precio_unidad": 1.06,
           "url": "https://www.alimerkaonline.es/10016163.html"
+        },
+        {
+          "supermercado": "Alimerka",
+          "nombre_real": "PAÑALES DE NIÑO, 8 A 13 AÑOS 9 UDS.",
+          "marca": "DRYNITES",
+          "precio": 9.54,
+          "unidad": "ud",
+          "precio_unidad": 1.06,
+          "url": "https://www.alimerkaonline.es/10010066.html"
         },
         {
           "supermercado": "Mercadona",
@@ -41622,6 +41676,15 @@
         },
         {
           "supermercado": "Alimerka",
+          "nombre_real": "PAÑALES TALLA 1 58 UDS.",
+          "marca": "DODOT SENSITIVE",
+          "precio": 16.75,
+          "unidad": "ud",
+          "precio_unidad": 0.29,
+          "url": "https://www.alimerkaonline.es/10027657.html"
+        },
+        {
+          "supermercado": "Alimerka",
           "nombre_real": "PAÑALES TALLA 3 56 UDS.",
           "marca": "DODOT SENSITIVE",
           "precio": 16.75,
@@ -41637,15 +41700,6 @@
           "unidad": "ud",
           "precio_unidad": 0.29,
           "url": "https://www.alimerkaonline.es/10025889.html"
-        },
-        {
-          "supermercado": "Alimerka",
-          "nombre_real": "PAÑALES TALLA 1 58 UDS.",
-          "marca": "DODOT SENSITIVE",
-          "precio": 16.75,
-          "unidad": "ud",
-          "precio_unidad": 0.29,
-          "url": "https://www.alimerkaonline.es/10027657.html"
         },
         {
           "supermercado": "Mercadona",
