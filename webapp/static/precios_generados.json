@@ -1,5 +1,5 @@
 {
-  "generado_en": "2026-12-21T14:17:36+00:00",
+  "generado_en": "2026-12-22T00:08:42+00:00",
   "cp": "33012",
   "resultados": [
     {
@@ -14836,15 +14836,6 @@
         },
         {
           "supermercado": "Mercadona",
-          "nombre_real": "Croquetas de merluza Hacendado ultracongelados",
-          "marca": "",
-          "precio": 2.3,
-          "unidad": "kg",
-          "precio_unidad": 6.57,
-          "url": ""
-        },
-        {
-          "supermercado": "Mercadona",
           "nombre_real": "Vieira Hacendado ultracongelada",
           "marca": "",
           "precio": 2.35,
@@ -17755,6 +17746,15 @@
         {
           "supermercado": "Mercadona",
           "nombre_real": "Patatas fritas onduladas sabor sal y vinagre",
+          "marca": "",
+          "precio": 1.25,
+          "unidad": "kg",
+          "precio_unidad": 8.33,
+          "url": ""
+        },
+        {
+          "supermercado": "Mercadona",
+          "nombre_real": "Patatas fritas onduladas sabor setas y trufa Hacendado",
           "marca": "",
           "precio": 1.25,
           "unidad": "kg",
@@ -23558,6 +23558,15 @@
           "unidad": "kg",
           "precio_unidad": 10.85,
           "url": "https://www.supermasymasonline.com/cereales-caramelo-y-chocolate-lion-proteina-nestle-340g/0017058.html"
+        },
+        {
+          "supermercado": "Hipercor",
+          "nombre_real": "cereales de desayuno en granola con avena 66% integral y chocolate negro envase 320 g - Kellogg's Special K",
+          "marca": "kellogg's special k",
+          "precio": 3.85,
+          "unidad": "kg",
+          "precio_unidad": 12.03,
+          "url": "https://www.hipercor.es/supermercado/B001020634101826-kelloggs-special-k-cereales-de-desayuno-en-granola-con-avena-66-integral-y-chocolate-negro-envase-320-g/"
         },
         {
           "supermercado": "Más y Más",
@@ -33373,7 +33382,7 @@
         },
         {
           "supermercado": "Mercadona",
-          "nombre_real": "Suavizante ropa Hipoalergénico Colonia Bosque Verde concentrado",
+          "nombre_real": "Suavizante ropa Violets Bosque Verde concentrado",
           "marca": "",
           "precio": 1.8,
           "unidad": "L",
@@ -33382,7 +33391,7 @@
         },
         {
           "supermercado": "Mercadona",
-          "nombre_real": "Suavizante ropa Violets Bosque Verde concentrado",
+          "nombre_real": "Suavizante ropa Hipoalergénico Colonia Bosque Verde concentrado",
           "marca": "",
           "precio": 1.8,
           "unidad": "L",
