@@ -1,5 +1,5 @@
 {
-  "generado_en": "2027-01-01T14:36:20+00:00",
+  "generado_en": "2027-01-01T23:20:39+00:00",
   "cp": "33012",
   "resultados": [
     {
@@ -277,15 +277,6 @@
         },
         {
           "supermercado": "Hipercor",
-          "nombre_real": "Leche entera sin lactosa brik 1 l - Pascual",
-          "marca": "pascual",
-          "precio": 1.58,
-          "unidad": "L",
-          "precio_unidad": 1.58,
-          "url": "https://www.hipercor.es/supermercado/B001020616400097-pascual-leche-entera-sin-lactosa-brik-1-l/"
-        },
-        {
-          "supermercado": "Hipercor",
           "nombre_real": "leche entera ecológica brik 1 l - Puleva",
           "marca": "puleva",
           "precio": 1.59,
@@ -310,6 +301,15 @@
           "unidad": "L",
           "precio_unidad": 1.07,
           "url": "https://www.hipercor.es/supermercado/B001020616500532-el-corte-ingles-leche-entera-botella-15-l/"
+        },
+        {
+          "supermercado": "Hipercor",
+          "nombre_real": "Leche entera sin lactosa brik 1 l - Pascual",
+          "marca": "pascual",
+          "precio": 1.65,
+          "unidad": "L",
+          "precio_unidad": 1.65,
+          "url": "https://www.hipercor.es/supermercado/B001020616400097-pascual-leche-entera-sin-lactosa-brik-1-l/"
         },
         {
           "supermercado": "Alimerka",
@@ -357,15 +357,6 @@
           "url": "https://www.hipercor.es/supermercado/B001020616500029-asturiana-leche-entera-botella-15-l/"
         },
         {
-          "supermercado": "Hipercor",
-          "nombre_real": "leche entera botella 1,5 l - Pascual",
-          "marca": "pascual",
-          "precio": 1.89,
-          "unidad": "L",
-          "precio_unidad": 1.26,
-          "url": "https://www.hipercor.es/supermercado/B001020616500581-pascual-leche-entera-botella-15-l/"
-        },
-        {
           "supermercado": "Mercadona",
           "nombre_real": "Leche entera Asturiana",
           "marca": "",
@@ -391,6 +382,15 @@
           "unidad": "L",
           "precio_unidad": 1.31,
           "url": "https://www.supermasymasonline.com/leche-entera-central-lechera-asturiana-1-5l/0028347.html"
+        },
+        {
+          "supermercado": "Hipercor",
+          "nombre_real": "leche entera botella 1,5 l - Pascual",
+          "marca": "pascual",
+          "precio": 1.99,
+          "unidad": "L",
+          "precio_unidad": 1.33,
+          "url": "https://www.hipercor.es/supermercado/B001020616500581-pascual-leche-entera-botella-15-l/"
         },
         {
           "supermercado": "Alimerka",
@@ -947,15 +947,6 @@
           "url": "https://www.hipercor.es/supermercado/B001020616600027-asturiana-leche-semidesnatada-botella-15-l/"
         },
         {
-          "supermercado": "Hipercor",
-          "nombre_real": "leche semidesnatada botella 1,5 l - Pascual",
-          "marca": "pascual",
-          "precio": 1.79,
-          "unidad": "L",
-          "precio_unidad": 1.19,
-          "url": "https://www.hipercor.es/supermercado/B001020616600571-pascual-leche-semidesnatada-botella-15-l/"
-        },
-        {
           "supermercado": "Mercadona",
           "nombre_real": "Leche semidesnatada Asturiana",
           "marca": "",
@@ -999,6 +990,15 @@
           "unidad": "L",
           "precio_unidad": 1.58,
           "url": ""
+        },
+        {
+          "supermercado": "Hipercor",
+          "nombre_real": "leche semidesnatada botella 1,5 l - Pascual",
+          "marca": "pascual",
+          "precio": 1.95,
+          "unidad": "L",
+          "precio_unidad": 1.3,
+          "url": "https://www.hipercor.es/supermercado/B001020616600571-pascual-leche-semidesnatada-botella-15-l/"
         },
         {
           "supermercado": "Alimerka",
@@ -1492,6 +1492,15 @@
           "url": "https://www.supermasymasonline.com/leche-desnatada-suprema-central-lechera-asturiana-1l/0028396.html"
         },
         {
+          "supermercado": "Hipercor",
+          "nombre_real": "leche desnatada sin lactosa brik 1 l - Pascual",
+          "marca": "pascual",
+          "precio": 1.49,
+          "unidad": "L",
+          "precio_unidad": 1.49,
+          "url": "https://www.hipercor.es/supermercado/B001020616400055-pascual-leche-desnatada-sin-lactosa-brik-1-l/"
+        },
+        {
           "supermercado": "Más y Más",
           "nombre_real": "Leche desnatada ECO CAMPOBIO 1L",
           "marca": "CAMPOBIO",
@@ -1499,15 +1508,6 @@
           "unidad": "L",
           "precio_unidad": 1.49,
           "url": "https://www.supermasymasonline.com/leche-desnatada-eco-campobio-1l/0028399.html"
-        },
-        {
-          "supermercado": "Hipercor",
-          "nombre_real": "leche desnatada sin lactosa brik 1 l - Pascual",
-          "marca": "pascual",
-          "precio": 1.55,
-          "unidad": "L",
-          "precio_unidad": 1.55,
-          "url": "https://www.hipercor.es/supermercado/B001020616400055-pascual-leche-desnatada-sin-lactosa-brik-1-l/"
         },
         {
           "supermercado": "Alimerka",
@@ -1930,21 +1930,21 @@
         },
         {
           "supermercado": "Hipercor",
+          "nombre_real": "leche desnatada sin lactosa brik 1 l - Pascual",
+          "marca": "pascual",
+          "precio": 1.49,
+          "unidad": "L",
+          "precio_unidad": 1.49,
+          "url": "https://www.hipercor.es/supermercado/B001020616400055-pascual-leche-desnatada-sin-lactosa-brik-1-l/"
+        },
+        {
+          "supermercado": "Hipercor",
           "nombre_real": "leche semidesnatada sin lactosa brik 1 l - Pascual",
           "marca": "pascual",
           "precio": 1.52,
           "unidad": "L",
           "precio_unidad": 1.52,
           "url": "https://www.hipercor.es/supermercado/B001020616400048-pascual-leche-semidesnatada-sin-lactosa-brik-1-l/"
-        },
-        {
-          "supermercado": "Hipercor",
-          "nombre_real": "leche desnatada sin lactosa brik 1 l - Pascual",
-          "marca": "pascual",
-          "precio": 1.55,
-          "unidad": "L",
-          "precio_unidad": 1.55,
-          "url": "https://www.hipercor.es/supermercado/B001020616400055-pascual-leche-desnatada-sin-lactosa-brik-1-l/"
         },
         {
           "supermercado": "Hipercor",
@@ -2234,9 +2234,9 @@
           "supermercado": "Hipercor",
           "nombre_real": "bebida de avena sabor natural 100% vegetal Sin Azúcar brik 1 l - Vivesoy",
           "marca": "vivesoy",
-          "precio": 2.06,
+          "precio": 2.14,
           "unidad": "L",
-          "precio_unidad": 2.06,
+          "precio_unidad": 2.14,
           "url": "https://www.hipercor.es/supermercado/B001020616900211-vivesoy-bebida-de-avena-sabor-natural-100-vegetal-sin-azucar-brik-1-l/"
         },
         {
@@ -2488,15 +2488,6 @@
           "url": "https://www.hipercor.es/supermercado/B001020616900617-alpro-bebida-de-soja-sin-azucar-100-vegetal-rica-en-proteinas-brik-1-l/"
         },
         {
-          "supermercado": "Hipercor",
-          "nombre_real": "bebida de soja ligera sin azúcar con aminoácidos esenciales, calcio y vitaminas D y B12 brik 1 l - Vivesoy",
-          "marca": "vivesoy",
-          "precio": 1.99,
-          "unidad": "L",
-          "precio_unidad": 1.99,
-          "url": "https://www.hipercor.es/supermercado/B001020616900997-vivesoy-bebida-de-soja-ligera-sin-azucar-con-aminoacidos-esenciales-calcio-y-vitaminas-d-y-b12-brik-1-l/"
-        },
-        {
           "supermercado": "Alimerka",
           "nombre_real": "BEBIDA DE SOJA ORIGINAL 1 LITRO",
           "marca": "VIVE SOY",
@@ -2504,6 +2495,15 @@
           "unidad": "L",
           "precio_unidad": 1.99,
           "url": "https://www.alimerkaonline.es/10029168.html"
+        },
+        {
+          "supermercado": "Hipercor",
+          "nombre_real": "bebida de soja ligera sin azúcar con aminoácidos esenciales, calcio y vitaminas D y B12 brik 1 l - Vivesoy",
+          "marca": "vivesoy",
+          "precio": 2.06,
+          "unidad": "L",
+          "precio_unidad": 2.06,
+          "url": "https://www.hipercor.es/supermercado/B001020616900997-vivesoy-bebida-de-soja-ligera-sin-azucar-con-aminoacidos-esenciales-calcio-y-vitaminas-d-y-b12-brik-1-l/"
         },
         {
           "supermercado": "Hipercor",
@@ -20285,15 +20285,6 @@
         },
         {
           "supermercado": "Hipercor",
-          "nombre_real": "Pimiento rojo gordo al peso (peso aproximado de la unidad 300 g)",
-          "marca": "",
-          "precio": 3.99,
-          "unidad": "kg",
-          "precio_unidad": 13.3,
-          "url": "https://www.hipercor.es/supermercado/B001018107400048-pimiento-rojo-gordo-al-peso-peso-aproximado-de-la-unidad-300-g/"
-        },
-        {
-          "supermercado": "Hipercor",
           "nombre_real": "Pimiento lamuyo verde gordo al peso (peso aproximado de la unidad 300 g)",
           "marca": "",
           "precio": 3.99,
@@ -20417,6 +20408,15 @@
           "unidad": "kg",
           "precio_unidad": 8.25,
           "url": "https://www.hipercor.es/supermercado/B001018123601801-huerta-de-carabana-pimiento-verde-de-malaga-bandeja-600-g-peso-aproximado/"
+        },
+        {
+          "supermercado": "Hipercor",
+          "nombre_real": "Pimiento rojo gordo al peso (peso aproximado de la unidad 300 g)",
+          "marca": "",
+          "precio": 4.99,
+          "unidad": "kg",
+          "precio_unidad": 16.63,
+          "url": "https://www.hipercor.es/supermercado/B001018107400048-pimiento-rojo-gordo-al-peso-peso-aproximado-de-la-unidad-300-g/"
         },
         {
           "supermercado": "Más y Más",
@@ -26992,18 +26992,9 @@
         },
         {
           "supermercado": "Hipercor",
-          "nombre_real": "infusión de manzanilla estuche 25 bolsitas - Hornimans",
-          "marca": "hornimans",
-          "precio": 2.29,
-          "unidad": "Unidad",
-          "precio_unidad": 0.09,
-          "url": "https://www.hipercor.es/supermercado/B001020666601057-hornimans-infusion-de-manzanilla-estuche-25-bolsitas/"
-        },
-        {
-          "supermercado": "Hipercor",
           "nombre_real": "infusión de manzanilla con anís estuche 25 bolsitas - Hornimans",
           "marca": "hornimans",
-          "precio": 2.29,
+          "precio": 2.16,
           "unidad": "Unidad",
           "precio_unidad": 0.09,
           "url": "https://www.hipercor.es/supermercado/B001020666601024-hornimans-infusion-de-manzanilla-con-anis-estuche-25-bolsitas/"
@@ -27012,7 +27003,7 @@
           "supermercado": "Hipercor",
           "nombre_real": "infusión de poleo menta estuche 25 bolsitas - Hornimans",
           "marca": "hornimans",
-          "precio": 2.29,
+          "precio": 2.16,
           "unidad": "Unidad",
           "precio_unidad": 0.09,
           "url": "https://www.hipercor.es/supermercado/B001020666600091-hornimans-infusion-de-poleo-menta-estuche-25-bolsitas/"
@@ -27021,10 +27012,19 @@
           "supermercado": "Hipercor",
           "nombre_real": "infusión de tila estuche 25 bolsitas - Hornimans",
           "marca": "hornimans",
-          "precio": 2.29,
+          "precio": 2.21,
           "unidad": "Unidad",
           "precio_unidad": 0.09,
           "url": "https://www.hipercor.es/supermercado/B001020666600109-hornimans-infusion-de-tila-estuche-25-bolsitas/"
+        },
+        {
+          "supermercado": "Hipercor",
+          "nombre_real": "infusión de manzanilla estuche 25 bolsitas - Hornimans",
+          "marca": "hornimans",
+          "precio": 2.29,
+          "unidad": "Unidad",
+          "precio_unidad": 0.09,
+          "url": "https://www.hipercor.es/supermercado/B001020666601057-hornimans-infusion-de-manzanilla-estuche-25-bolsitas/"
         },
         {
           "supermercado": "Alimerka",
@@ -27854,9 +27854,9 @@
           "supermercado": "Hipercor",
           "nombre_real": "agua mineral natural con gas botella 1 l - San Pellegrino",
           "marca": "san pellegrino",
-          "precio": 1.38,
+          "precio": 1.39,
           "unidad": "L",
-          "precio_unidad": 1.38,
+          "precio_unidad": 1.39,
           "url": "https://www.hipercor.es/supermercado/B001018631900869-san-pellegrino-agua-mineral-natural-con-gas-botella-1-l/"
         },
         {
